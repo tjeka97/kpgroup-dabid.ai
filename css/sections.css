@@ -1,0 +1,99 @@
+@charset "utf-8";
+/* ==========================================================================
+   다입찰 디자인 시스템 — 섹션 레시피 (서비스 소개 계열 페이지)
+   tokens.css → components.css → sections.css 순서로 연결한다.
+   여기 있는 섹션은 sections/*.html 레시피와 1:1로 대응한다.
+   근거: 통합본 css/product·start·alerts·org·cases.css 의 최종 적용값
+   규칙: 새 값 직접 입력 금지(토큰 사용). 예외는 줄 끝에 ds-allow 주석.
+   ========================================================================== */
+
+/* ---- 블록 라벨 (섹션·카드 위 작은 pill) ---- */
+.block-label { display: inline-flex; align-items: center; padding: 7px 14px; border-radius: var(--radius-pill); background: var(--indigo-50); color: var(--brand-500); font-size: var(--fs-sm); font-weight: 600; line-height: 1.4; letter-spacing: -0.35px; white-space: nowrap; } /* ds-allow: 7px 14px 시안값 */
+.block-label--outline { background: var(--surface); border: 1px solid var(--brand-300); }
+
+/* ---- S1. 서비스 히어로 (svc-hero) — 흰 배경 + 글로우 3개 ---- */
+.svc-hero { position: relative; display: flex; flex-direction: column; align-items: center; padding: 96px var(--pad-x); background: var(--bg-page); overflow: hidden; text-align: center; } /* ds-allow: 96px 시안값 */
+.svc-hero__glow { --frame-left: max(0px, calc((100% - var(--page-width)) / 2)); position: absolute; pointer-events: none; user-select: none; }
+.svc-hero__glow--1 { left: calc(var(--frame-left) - 100px); top: -330px; width: 957px; height: 631px; } /* ds-allow */
+.svc-hero__glow--2 { left: calc(var(--frame-left) + 920px); top: -40px; width: 675px; height: 571px; } /* ds-allow */
+.svc-hero__glow--3 { left: calc(var(--frame-left) - 320px); top: -100px; width: 667px; height: 564px; } /* ds-allow */
+.svc-hero__inner { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); width: 100%; }
+.svc-hero__title { margin: 0; font-size: var(--fs-h2); font-weight: 700; line-height: 1.4; letter-spacing: -1px; color: var(--text-heading); word-break: keep-all; text-wrap: balance; }
+.svc-hero__desc { margin: 0; font-size: var(--fs-lead); font-weight: 500; line-height: 1.6; letter-spacing: -0.425px; color: var(--text-body-strong); word-break: keep-all; }
+.svc-hero__cta { display: flex; gap: var(--space-3); padding-top: var(--space-10); }
+.svc-hero .btn--primary { box-shadow: 0 8px 20px -8px rgba(37, 99, 235, .5); } /* ds-allow: 메인 버튼 그림자 */
+.svc-hero .btn--primary:hover { background: var(--surface); color: var(--brand-500); }
+
+/* ---- S2. 섹션 머리 — components.css .sec-head 사용 (라벨 + 제목 + 설명) ---- */
+
+/* ---- S3. 방법 카드 (case) — 목업 + 설명 박스 2개, 펼친 상태 고정 ---- */
+.case-wrap { display: grid; gap: var(--space-6); padding: var(--space-section-sm) var(--pad-x) var(--space-section); }
+.case__card { display: grid; gap: var(--space-8); padding: var(--space-10); border: 1px solid var(--line); border-radius: var(--radius-2xl); background: var(--surface); }
+.case__head { display: grid; gap: var(--space-3); justify-items: start; }
+.case__title { font-size: var(--fs-h3); font-weight: 600; line-height: 1.4; letter-spacing: -0.75px; color: var(--text-heading); word-break: keep-all; }
+.case__body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-8); align-items: stretch; }
+.case__copy { display: grid; gap: var(--space-4); align-content: start; }
+
+/* ---- 설명 박스 — 정성 문장만(숫자 금지, lint 검사) ---- */
+.info-box { display: grid; gap: var(--space-2); padding: var(--space-5) var(--space-6); border-radius: var(--radius-lg); background: var(--bg-subtle); }
+.info-box__title { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--brand-500); }
+.info-box__text { margin: 0; font-size: var(--fs-body); font-weight: 500; line-height: var(--lh-read); color: var(--text-body); word-break: keep-all; }
+.info-box__text p { margin: 0; }
+
+/* ---- 목업 키트 — 제품 화면 예시. 높이 고정, 넘치면 잘림(높이 늘리지 않음) ---- */
+.mock { display: grid; gap: var(--space-3); align-content: start; height: 100%; min-height: 240px; padding: var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--bg-page); overflow: hidden; } /* ds-allow: 240 */
+.mock__label { margin: 0; font-size: var(--fs-xs); font-weight: 600; color: var(--text-muted); }
+.mock__chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.mock__row { display: grid; gap: var(--space-2); padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.mock__row-title { margin: 0; font-size: var(--fs-sm); font-weight: 600; color: var(--text-heading); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mock__bar { display: block; height: 6px; width: 60%; border-radius: var(--radius-pill); background: var(--brand-100); } /* ds-allow: 6px 막대 */
+.tag { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: var(--radius-pill); font-size: var(--fs-xs); font-weight: 600; white-space: nowrap; } /* ds-allow: 26px */
+.tag--brand { background: var(--brand-50); color: var(--brand-500); }
+.tag--slate { background: var(--bg-subtle); color: var(--text-body); }
+.tag--purple { background: var(--purple-50); color: var(--purple-700); }
+.tag--green { background: var(--success-bg); color: var(--success-fg); }
+.tag--white { background: var(--surface); color: var(--text-body); border: 1px solid var(--line); }
+
+/* ---- S4. 짚어둘 것 — components.css .num-cards 사용 ---- */
+
+/* ---- S5. FAQ(정적) — 펼친 Q&A 카드 목록, 폭 960 ---- */
+.faq-list { display: grid; gap: var(--space-4); width: 100%; max-width: var(--narrow-width); margin: 0 auto; }
+.faq-item { display: flex; gap: var(--space-6); padding: 28px var(--space-8); border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); } /* ds-allow: 28px */
+.faq-item__badge { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: var(--radius-sm); background: var(--brand-50); color: var(--brand-500); font-size: var(--fs-sm); font-weight: 700; } /* ds-allow: 32 */
+.faq-item__txt { display: grid; gap: 10px; min-width: 0; } /* ds-allow */
+.faq-item__q { margin: 0; font-size: var(--fs-title); font-weight: 700; color: var(--text-heading); word-break: keep-all; }
+.faq-item__a { margin: 0; font-size: var(--fs-body); font-weight: 500; line-height: var(--lh-read); color: var(--text-body); word-break: keep-all; }
+
+/* ---- S6. 마감 — components.css .closing.closing--newsletter 사용 ---- */
+
+/* ---- 반응형 (구간은 tokens.css와 동일: 1099 / 859 / 767) ---- */
+@media (max-width: 1099px) {
+  .case__body { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 859px) {
+  .svc-hero { padding: var(--space-section) var(--pad-x); }
+  .case__card { padding: var(--space-6); }
+}
+@media (max-width: 767px) {
+  .svc-hero__glow { display: none; }
+  .svc-hero__cta { width: 100%; }
+  .svc-hero__cta .btn { flex: 1; }
+  .faq-item { padding: var(--space-5); gap: var(--space-4); }
+}
+
+/* ---- S7. 환영 카드 (welcome) — 온보딩 첫 화면. 셸 없이 화면 가운데 카드 1장 ----
+   이미지 → 제목 → 강조 질문 → 안내 → 체크 포인트 → 꽉 찬 버튼 */
+.welcome-screen { display: grid; place-items: center; min-height: 100vh; padding: var(--space-8) var(--space-4); background: var(--bg-subtle); }
+.welcome { display: grid; gap: var(--space-6); width: 100%; max-width: 560px; padding: var(--space-8) var(--space-6) var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-2xl); background: var(--surface); box-shadow: var(--shadow-lg); } /* ds-allow: 560 모달 폭 */
+.welcome__visual { justify-self: center; width: 230px; height: 140px; border-radius: var(--radius-xl); background: var(--brand-50); overflow: hidden; } /* ds-allow: 시안 이미지 크기 */
+.welcome__visual img, .welcome__visual svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.welcome__head { display: grid; gap: var(--space-3); text-align: center; }
+.welcome__title { margin: 0; font-size: var(--fs-h3); font-weight: 700; letter-spacing: -0.5px; color: var(--text-heading); }
+.welcome__lead { margin: 0; font-size: var(--fs-title); font-weight: 700; color: var(--brand-500); }
+.welcome__desc { margin: 0; font-size: var(--fs-body); font-weight: 500; color: var(--text-body); word-break: keep-all; }
+.welcome__point { display: grid; gap: var(--space-2); padding: var(--space-4) var(--space-2) 0; }
+.welcome__point-title { display: flex; align-items: center; gap: var(--space-2); margin: 0; font-size: var(--fs-body); font-weight: 700; color: var(--text-heading); }
+.welcome__point-title svg { flex: none; width: 16px; height: 16px; color: var(--brand-500); } /* ds-allow: 아이콘 */
+.welcome__point-desc { margin: 0; font-size: var(--fs-sm); color: var(--text-body); }
+.welcome .btn--block { height: 52px; border-radius: var(--radius-lg); } /* ds-allow: 시안 버튼 높이 */
+@media (max-width: 767px) { .welcome { padding: var(--space-6) var(--space-4) var(--space-4); } }

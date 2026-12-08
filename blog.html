@@ -8,6 +8,7 @@
 <link rel="icon" href="icon/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="css/blog.css">
+<link rel="stylesheet" href="css/shell.css">
 </head>
 <body>
 <div class="page">
@@ -37,11 +38,12 @@
         <a href="cases.html">활용 사례</a>
         <a href="pricing.html">요금 안내</a>
         <a href="faq.html">이용가이드·FAQ</a>
+        <a href="blog.html" aria-current="page">블로그</a>
       </nav>
     </div>
     <div class="gnb__right">
-      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
-      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      <a class="gnb__btn gnb__btn--ghost" href="login.html">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="signup.html">가입 시작</a>
     </div>
     <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
       <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
@@ -57,9 +59,10 @@
       <a href="cases.html">활용 사례</a>
       <a href="pricing.html">요금 안내</a>
       <a href="faq.html">이용가이드·FAQ</a>
+      <a href="blog.html" aria-current="page">블로그</a>
       <div class="gnb__mobile-btns">
-        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
-        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+        <a class="gnb__btn gnb__btn--ghost" href="login.html">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="signup.html">가입 시작</a>
       </div>
     </nav>
   </header>
@@ -82,7 +85,7 @@
         <h2 class="section-head" id="latest-title">최신 글</h2>
         <div class="latest__grid">
           <a class="latest-card" href="blog-detail.html">
-            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="thumb"><img src="images/blog/policy-qualification.svg" alt="체크리스트 문서와 확인 표시 일러스트"></span>
             <span class="latest-card__body">
               <span class="cat-label">제도·개정</span>
               <span class="latest-card__title">적격심사 기준이 바뀌면 중소기업 입찰에서 무엇을 다시 봐야 할까</span>
@@ -90,7 +93,7 @@
             </span>
           </a>
           <a class="latest-card" href="blog-detail.html">
-            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="thumb"><img src="images/blog/guide-price.svg" alt="두 금액을 나란히 비교하는 카드 일러스트"></span>
             <span class="latest-card__body">
               <span class="cat-label">입찰 가이드</span>
               <span class="latest-card__title">기초금액과 예정가격, 투찰 전에 구분해야 할 두 숫자</span>
@@ -98,7 +101,7 @@
             </span>
           </a>
           <a class="latest-card" href="blog-detail.html">
-            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="thumb"><img src="images/blog/data-quarterly.svg" alt="분야별 공고 수를 나타낸 막대그래프 일러스트"></span>
             <span class="latest-card__body">
               <span class="cat-label">시장 데이터</span>
               <span class="latest-card__title">3분기 용역 공고, 어떤 분야에서 늘고 줄었나</span>
@@ -121,16 +124,16 @@
           </div>
 
           <ul class="rows">
-            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">적격심사 기준이 바뀌면 중소기업 입찰에서 무엇을 다시 봐야 할까</span><span class="row__summary">개정 기준은 시행일 이후 공고부터 적용됩니다. 평가 항목별로 달라지는 점과 이미 공고된 건의 처리를 정리했습니다.</span><time class="meta" datetime="2026-10-20">2026.10.20</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
-            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">기초금액과 예정가격, 투찰 전에 구분해야 할 두 숫자</span><span class="row__summary">두 금액은 정해지는 시점과 공개 여부가 다릅니다. 투찰률을 계산하기 전에 어느 쪽을 기준으로 삼아야 하는지 정리했습니다.</span><time class="meta" datetime="2026-10-17">2026.10.17</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
-            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">시장 데이터</span><span class="row__title">3분기 용역 공고, 어떤 분야에서 늘고 줄었나</span><span class="row__summary">공개된 입찰공고를 분야별로 모아 분기 흐름을 봤습니다. 특정 기관이나 업체가 아닌 시장 전체 집계입니다.</span><time class="meta" datetime="2026-10-14">2026.10.14</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
-            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">나라장터 입찰 참가 등록, 처음이라면 이 순서로</span><span class="row__summary">인증서 준비부터 업종 등록, 입찰 참가 신청까지 처음 하는 담당자가 자주 막히는 지점을 순서대로 짚었습니다.</span><time class="meta" datetime="2026-10-09">2026.10.09</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
-            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">공동수급 협정서, 개정 서식에서 달라진 칸</span><span class="row__summary">구성원별 분담 내용과 지분을 적는 방식이 바뀌었습니다. 새 서식으로 작성할 때 놓치기 쉬운 칸을 모았습니다.</span><time class="meta" datetime="2026-10-02">2026.10.02</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">적격심사 기준이 바뀌면 중소기업 입찰에서 무엇을 다시 봐야 할까</span><span class="row__summary">개정 기준은 시행일 이후 공고부터 적용됩니다. 평가 항목별로 달라지는 점과 이미 공고된 건의 처리를 정리했습니다.</span><time class="meta" datetime="2026-10-20">2026.10.20</time></span><span class="thumb thumb--sm"><img src="images/blog/policy-qualification.svg" alt="체크리스트 문서와 확인 표시 일러스트"></span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">기초금액과 예정가격, 투찰 전에 구분해야 할 두 숫자</span><span class="row__summary">두 금액은 정해지는 시점과 공개 여부가 다릅니다. 투찰률을 계산하기 전에 어느 쪽을 기준으로 삼아야 하는지 정리했습니다.</span><time class="meta" datetime="2026-10-17">2026.10.17</time></span><span class="thumb thumb--sm"><img src="images/blog/guide-price.svg" alt="두 금액을 나란히 비교하는 카드 일러스트"></span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">시장 데이터</span><span class="row__title">3분기 용역 공고, 어떤 분야에서 늘고 줄었나</span><span class="row__summary">공개된 입찰공고를 분야별로 모아 분기 흐름을 봤습니다. 특정 기관이나 업체가 아닌 시장 전체 집계입니다.</span><time class="meta" datetime="2026-10-14">2026.10.14</time></span><span class="thumb thumb--sm"><img src="images/blog/data-quarterly.svg" alt="분야별 공고 수를 나타낸 막대그래프 일러스트"></span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">나라장터 입찰 참가 등록, 처음이라면 이 순서로</span><span class="row__summary">인증서 준비부터 업종 등록, 입찰 참가 신청까지 처음 하는 담당자가 자주 막히는 지점을 순서대로 짚었습니다.</span><time class="meta" datetime="2026-10-09">2026.10.09</time></span><span class="thumb thumb--sm"><img src="images/blog/guide-registration.svg" alt="인증서 준비부터 등록 완료까지 단계 일러스트"></span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">공동수급 협정서, 개정 서식에서 달라진 칸</span><span class="row__summary">구성원별 분담 내용과 지분을 적는 방식이 바뀌었습니다. 새 서식으로 작성할 때 놓치기 쉬운 칸을 모았습니다.</span><time class="meta" datetime="2026-10-02">2026.10.02</time></span><span class="thumb thumb--sm"><img src="images/blog/policy-joint.svg" alt="협정서 문서와 구성원별 지분 원그래프 일러스트"></span></a></li>
           </ul>
 
           <nav class="pager" aria-label="페이지">
             <a class="pager__btn is-disabled" href="#" aria-label="이전 페이지" aria-disabled="true"><span class="ico ico--prev" aria-hidden="true"></span></a>
-            <a class="pager__btn" href="/blog?page=1" aria-current="page">1</a>
+            <a class="pager__btn" href="#" aria-current="page">1</a>
             <a class="pager__btn is-disabled" href="#" aria-label="다음 페이지" aria-disabled="true"><span class="ico ico--next" aria-hidden="true"></span></a>
           </nav>
         </section>
@@ -159,10 +162,10 @@
        ==================================================================== -->
   <footer class="footer">
     <div class="footer__columns">
-      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
-      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
-      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
-      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#" onclick="alert('PMS 준비중입니다'); return false;">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="#">문의하기</a><a href="#">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="login.html">로그인</a><a href="signup.html">회원가입</a></nav>
     </div>
     <div class="footer__bizbar">
       <span class="biz">상호<span class="biz__value">(주)하라</span></span>
@@ -198,7 +201,7 @@
         <label class="consent">
           <input type="checkbox" name="consent_privacy" required>
           <span class="consent__text"><span class="consent__req">(필수)</span> 개인정보 수집·이용 동의</span>
-          <a class="consent__link" href="/privacy/newsletter">전문 보기</a>
+          <a class="consent__link" href="#">전문 보기</a>
         </label>
         <input class="hp" type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="nl-form__actions"><button class="modal__close" type="submit">구독 신청</button></div>

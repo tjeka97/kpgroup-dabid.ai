@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* ==========================================================================
+   다입찰 로그인 · 회원가입 (login.html · signup.html)
+   https://dabid.ai/app/login · /app/signup 화면의 값을 그대로 옮김
+   ========================================================================== */
+@font-face { font-family: "Pretendard Variable"; font-weight: 45 920; font-style: normal; font-display: swap; src: url("../fonts/PretendardVariable.woff2") format("woff2"); }
+
+.bc-auth-root {
+  --brand-50: #eff6ff; --brand-100: #c7d9fb; --brand: #2563eb; --brand-700: #1d4ed8;
+  --ink-50: #f8fafc; --ink-100: #f1f5f9; --border: #e2e8f0; --border-control: #cbd5e1;
+  --t1: #111; --t2: #3e3f3f; --t3: #979a9c; --heading: #1e293b;
+  --success: #16a34a; --success-bg: #e2fae9; --danger: #dc2626; --danger-bg: #fef2f2; --danger-bd: #fecaca;
+  --shadow-sm: 0 1px 2px #0f172a0f;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font); color: var(--t2); font-size: 16px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
+}
+html, body { margin: 0; padding: 0; }
+.bc-auth-root, .bc-auth-root *, .bc-auth-root ::before, .bc-auth-root ::after { box-sizing: border-box; }
+.bc-auth-root p { margin: 0; }
+
+.bc-wrap { display: flex; flex-direction: column; min-height: 100vh; background: var(--ink-50); }
+.bc-logobar { flex: 0 0 auto; display: flex; justify-content: space-between; align-items: center; height: 64px; padding: 0 24px; background: #fff; border-bottom: 1px solid var(--border); }
+.bc-lg { display: flex; align-items: center; text-decoration: none; }
+.bc-lg img { display: block; width: 130px; height: 33px; }
+.bc-backbtn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 10px; border: 0; border-radius: 10px; background: none; font-family: var(--font); font-size: 14px; font-weight: 500; line-height: 21px; color: var(--t2); text-decoration: none; cursor: pointer; }
+.bc-backbtn:hover { background: var(--ink-50); color: var(--brand); }
+.bc-authbody { flex: 1 1 0%; display: flex; justify-content: center; align-items: flex-start; padding: 24px; }
+.bc-view { display: flex; flex-direction: column; align-items: center; width: 100%; margin: auto 0; }
+
+.bc-acard { display: grid; gap: 16px; width: 420px; max-width: 100%; padding: 32px; background: #fff; border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-sm); }
+.bc-acard.is-w720 { gap: 10px; width: 720px; padding: 26px 32px; }
+.bc-acard[hidden] { display: none; }
+.bc-auth-root h1 { margin: 0; font-size: 24px; font-weight: 700; line-height: 34px; color: var(--t1); }
+.bc-hd { display: grid; gap: 6px; }
+.bc-lead { margin: -8px 0 0 !important; font-size: 14px; line-height: 22px; color: var(--t2); }
+
+.bc-form { display: grid; gap: 16px; }
+.bc-afield { display: grid; align-content: start; gap: 6px; }
+.bc-afield label { font-size: 13px; font-weight: 600; line-height: 20px; color: var(--t2); }
+.bc-req { font-weight: 600; color: var(--danger); }
+.bc-ainp { width: 100%; height: 48px; padding: 0 14px; border: 1px solid var(--border-control); border-radius: 12px; background: #fff; font-family: var(--font); font-size: 15px; color: var(--t1); }
+.bc-ainp::placeholder { color: var(--t3); }
+.bc-ainp:focus { outline: none; border-width: 2px; border-color: var(--brand); padding: 0 13px; }
+.bc-ainp:disabled { background: var(--ink-50); color: var(--t2); }
+.bc-ainp.is-bad { border-color: var(--danger); }
+select.bc-ainp { appearance: auto; }
+.bc-arow2 { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.bc-cols2 { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 14px; }
+.bc-ahelp { margin: 0; font-size: 13px; line-height: 20px; color: var(--t2); }
+.bc-ahelp.is-err { color: var(--danger); }
+.bc-ahelp.is-ok { font-weight: 600; color: var(--success); }
+
+.bc-abtn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border: 1px solid transparent; border-radius: 12px; font-family: var(--font); font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.bc-abtn.is-primary { background: var(--brand); color: #fff; }
+.bc-abtn.is-primary:hover { background: var(--brand-700); }
+.bc-abtn.is-sec { background: #fff; border-color: var(--border-control); color: var(--heading); }
+.bc-abtn.is-sec:hover { background: var(--ink-50); }
+.bc-abtn:disabled, .bc-abtn:disabled:hover { background: var(--ink-100); border-color: transparent; color: var(--border-control); cursor: not-allowed; }
+.bc-cta { width: 100%; margin-top: 4px; }
+.bc-cta2 { display: grid; grid-template-columns: auto 1fr; gap: 10px; margin-top: 4px; }
+
+.bc-links { display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 13px; line-height: 19.5px; color: var(--t2); }
+.bc-links a { color: var(--t2); text-decoration: none; cursor: pointer; }
+.bc-links a:hover { color: var(--brand); }
+.bc-links i { display: block; width: 1px; height: 12px; background: var(--border); }
+.bc-signup { margin: 16px 0 0 !important; text-align: center; font-size: 14px; line-height: 21px; color: var(--t2); }
+.bc-signup a { font-weight: 600; color: var(--brand); text-decoration: none; }
+
+.bc-chk { display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 14px; line-height: 21px; color: var(--t1); cursor: pointer; }
+.bc-chk input { flex: 0 0 auto; width: 18px; height: 18px; margin: 0; accent-color: var(--brand); }
+.bc-grow { flex: 1 1 0%; }
+.bc-chk .bc-more { font-size: 13px; color: var(--t2); }
+button.bc-more { padding: 0; border: 0; background: none; font-family: var(--font); cursor: pointer; }
+button.bc-more:hover { color: var(--brand); }
+.bc-chk.is-all { margin-bottom: 2px; padding-bottom: 10px; border-bottom: 1px solid var(--border); font-weight: 600; }
+.bc-gl { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--t2); }
+.bc-asep { height: 1px; margin: 8px 0; background: var(--border); }
+
+.bc-steps { display: flex; align-items: center; }
+.bc-steps .bc-s { display: flex; align-items: center; gap: 7px; }
+.bc-steps .bc-n { display: flex; justify-content: center; align-items: center; width: 24px; height: 24px; border-radius: 999px; background: var(--ink-100); font-size: 12px; font-weight: 700; color: var(--t2); }
+.bc-steps .bc-s.is-on .bc-n { background: var(--brand); color: #fff; }
+.bc-steps .bc-s.is-done .bc-n { background: var(--brand-50); color: var(--brand); }
+.bc-steps .bc-slb { font-size: 13px; font-weight: 600; color: var(--t2); }
+.bc-steps .bc-s.is-on .bc-slb { color: var(--t1); }
+.bc-steps .bc-bar { width: 40px; height: 2px; margin: 0 10px; background: var(--border); }
+.bc-steps .bc-bar.is-done { background: var(--brand-100); }
+
+.bc-alert { display: flex; gap: 9px; margin-top: 9px; padding: 8px 12px; border-radius: 12px; font-size: 13px; line-height: 21px; word-break: keep-all; }
+.bc-alert b { display: block; margin-bottom: 2px; font-weight: 600; }
+.bc-alert.is-success { background: var(--success-bg); color: var(--t2); }
+.bc-alert.is-success b { color: var(--success); }
+.bc-alert.is-danger { background: var(--danger-bg); border: 1px solid var(--danger-bd); color: var(--t2); }
+.bc-alert.is-danger b { color: var(--danger); }
+.bc-alert[hidden], .bc-codewrap[hidden], .bc-ahelp[hidden] { display: none; }
+
+.bc-codehelp { display: flex; justify-content: space-between; font-size: 13px; line-height: 20px; color: var(--t2); }
+.bc-codehelp b { font-weight: 600; color: var(--brand); font-variant-numeric: tabular-nums; }
+.bc-codewrap { display: grid; gap: 6px; }
+
+.bc-pwl { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: -6px; }
+.bc-pwl span { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--t2); }
+.bc-pwl span.is-ok { font-weight: 600; color: var(--success); }
+.bc-pwl i { display: block; width: 13px; height: 13px; border: 1.5px solid var(--border-control); border-radius: 999px; }
+.bc-pwl span.is-ok i { border-color: var(--success); background: var(--success); }
+
+/* 가입 완료 */
+.bc-okmark { display: flex; justify-content: center; align-items: center; width: 112px; height: 112px; margin: 0 auto 2px; border-radius: 999px; background: var(--brand-50); color: var(--brand); }
+.bc-acard.is-center, .bc-acard.is-center .bc-hd { text-align: center; }
+
+@media (max-width: 767px) {
+  .bc-logobar { padding: 0 16px; }
+  .bc-authbody { padding: 24px 16px; }
+  .bc-acard, .bc-acard.is-w720 { padding: 24px 20px; }
+  .bc-cols2 { grid-template-columns: 1fr; }
+  .bc-steps .bc-bar { width: 24px; margin: 0 8px; }
+}

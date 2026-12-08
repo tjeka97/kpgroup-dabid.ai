@@ -118,3 +118,10 @@
    ========================================================================== */
 .faq__pager[hidden] { display: none; }
 /* 모양·상태(hover·현재·.is-disabled)는 모두 design-system .pager 그대로 */
+
+/* ---- GNB 드롭다운 통일 — 메인·시작하기 등과 같은 값 (여백 6px · 항목 모서리 4px) ---- */
+.gnb__dropdown { padding: 6px; }
+.gnb__ddrow { border-radius: 4px; }
+.gnb .gnb__ddtitle { line-height: 1.4; letter-spacing: -0.375px; }
+.gnb .gnb__dddesc { margin-top: 0; line-height: 1.4; font-weight: 500; letter-spacing: -0.375px; }
+.gnb .gnb__ddtitle .badge { height: 22px; padding: 0 8px; }

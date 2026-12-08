@@ -457,3 +457,58 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* OPEN BETA 띠 반응형: 문구 좌측, 혜택 보기 우측 */
 @media (max-width:1279px){.beta-bar{display:grid;grid-template-columns:1fr auto;align-items:center;justify-items:start;column-gap:12px;row-gap:4px;height:auto;min-height:44px;padding-top:10px;padding-bottom:10px;text-align:left}.beta-bar__tag{grid-column:1}.beta-bar__link{grid-column:2;grid-row:1 / span 2;align-self:center;white-space:nowrap}}
+
+/* 모바일 메뉴 아이콘 — 다른 페이지(shell.css)와 동일: 닫힘 ≡, 열림 ✕ */
+.gnb__menu svg { width: 24px; height: 24px; }
+.gnb__menu .ic-close { display: none; }
+.gnb__menu[aria-expanded="true"] .ic-open { display: none; }
+.gnb__menu[aria-expanded="true"] .ic-close { display: block; }
+
+/* ==========================================================================
+   푸터 — 다른 페이지(shell.css §6)와 동일하게 맞춤. 블로그 예전 1줄 푸터 규칙을 덮는다.
+   ========================================================================== */
+.footer {
+  --s-brand-300: #c7d2fe; --s-body: #64748b; --s-muted: #94a3b8;
+  --s-footer-bg: #0f172a; --s-footer-line: #24345c;
+  --s-pad-x: max(var(--gutter, 120px), calc((100% - 1200px) / 2));
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+.footer * { box-sizing: border-box; }
+.footer a { color: inherit; text-decoration: none; }
+.footer p { margin: 0; }
+.footer { width: 100%; max-width: none; margin: 0; padding: 32px var(--s-pad-x) 0; background: var(--s-footer-bg); color: #fff; }
+.footer__columns { display: flex; flex-wrap: nowrap; gap: 32px; padding: 0 0 32px; }
+.footer__col { display: flex; flex-direction: column; gap: 12px; width: 200px; }
+.footer__heading { margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--s-muted); }
+.footer__col a { font-size: 13px; font-weight: 600; line-height: 1.4; letter-spacing: -0.325px; color: #fff; }
+.footer__col a:hover { color: var(--s-brand-300); }
+.footer__bizbar { display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 24px 0; border-top: 1px solid var(--s-footer-line); }
+.footer .biz { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--s-muted); }
+.footer .biz__value { padding: 0 8px; border-left: 1px solid var(--s-footer-line); white-space: normal; }
+.footer .minor {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 24px;
+  padding: 16px 0 24px; border-top: 1px solid var(--s-footer-line); font-size: 12px; color: var(--s-muted);
+}
+.minor__contact { display: flex; gap: 24px; }
+.minor__contact a:hover { color: #fff; }
+.minor__key { margin-right: 6px; color: var(--s-body); }
+.footer.footer { display: block; gap: 0; }
+.footer .footer__columns { flex-direction: row; align-items: flex-start; flex-wrap: nowrap; width: auto; gap: 32px; }
+.footer .footer__col, .footer .footer__col:last-child { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; gap: 12px; margin: 0; text-align: left; }
+.footer .footer__col a { color: #fff; white-space: nowrap; line-height: 1.4; }
+.footer .footer__bizbar { width: auto; padding: 24px 0; border-top: 1px solid var(--s-footer-line); }
+.footer .biz__key, .footer .biz__value { font-size: 11px; font-weight: 400; line-height: 1.4; letter-spacing: -0.275px; color: var(--s-muted); }
+.footer .footer__col a[aria-current="page"] { color: #fff; }
+.footer .footer__col a:hover { color: var(--s-brand-300); }
+@media (max-width: 1279px) { .footer { --s-pad-x: max(var(--gutter, 48px), 48px); } }
+@media (max-width: 859px) {
+  .footer { --s-pad-x: 24px; padding-top: 32px; padding-bottom: 0; }
+  .footer .footer__columns { flex-wrap: wrap; row-gap: 24px; }
+  .footer .footer__col, .footer .footer__col:last-child { width: calc(50% - 16px); }
+}
+@media (max-width: 767px) {
+  .footer { --s-pad-x: 16px; }
+  .footer .minor { flex-direction: column; align-items: flex-start; }
+  .minor__contact { flex-wrap: wrap; gap: 4px 16px; }
+}

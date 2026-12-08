@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다입찰 로그인</title>
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+<div class="bc-auth-root">
+  <div class="bc-wrap">
+    <div class="bc-logobar">
+      <a class="bc-lg" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="130" height="33"></a>
+      <a class="bc-backbtn" href="index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>뒤로</a>
+    </div>
+    <div class="bc-authbody">
+      <div class="bc-view">
+        <div class="bc-acard">
+          <div class="bc-hd">
+            <h1>로그인</h1>
+            <p class="bc-lead">다시 오셨네요.</p>
+          </div>
+          <form class="bc-form" id="login-form" novalidate>
+            <div class="bc-afield">
+              <label for="bc-login-email">이메일</label>
+              <input id="bc-login-email" class="bc-ainp" type="email" autocomplete="username" placeholder="name@company.com" required>
+            </div>
+            <div class="bc-afield">
+              <label for="bc-login-pw">비밀번호</label>
+              <input id="bc-login-pw" class="bc-ainp" type="password" autocomplete="current-password" required>
+            </div>
+            <label class="bc-chk"><input type="checkbox"><span class="bc-grow">로그인 유지 (30일)</span></label>
+            <button type="submit" class="bc-abtn is-primary bc-cta">로그인</button>
+            <div class="bc-links">
+              <a href="#" data-soon="ID 찾기">ID 찾기</a><i></i><a href="#" data-soon="비밀번호 찾기">비밀번호 찾기</a><i></i><a href="mailto:help@dabid.ai">고객센터 문의</a>
+            </div>
+          </form>
+        </div>
+        <p class="bc-signup">아직 계정이 없으신가요? <a href="signup.html">회원가입</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>
