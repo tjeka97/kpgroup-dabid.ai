@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>요금 안내 | 다입찰</title>
+<meta name="description" content="조직 하나에 월 정액. 등급별 포함 좌석과 한도, 체험과 해지 방법을 안내합니다.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/pricing-base.css">
+<link rel="stylesheet" href="css/pricing.css">
+<link rel="stylesheet" href="css/shell.css">
+</head>
+<body>
+<!-- OBT 안내 모달 — 오픈 베타 기간 동안 요금 화면 전체를 가린다 -->
+<div class="obt-modal" style="position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; gap: 16px; align-items: center; justify-content: center; padding: 16px; background: rgba(23, 23, 26, 0.32); font-family: 'Pretendard Variable', Pretendard, sans-serif">
+<div role="dialog" aria-modal="true" aria-labelledby="obt-title" style="width: 100%; max-width: 440px; box-sizing: border-box; background: #ffffff; border-radius: 20px; overflow: hidden; box-shadow: 0 2px 8px rgba(15, 23, 41, 0.05), 0 30px 70px -30px rgba(66, 56, 201, 0.36); display: flex; flex-direction: column; text-align: center">
+<div style="height: 6px; background: linear-gradient(90deg, #2563eb 0%, #4f46e5 55%, #7e22ce 100%)"></div>
+<div style="padding: 40px 32px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 12px; border-radius: 9999px; background: linear-gradient(90deg, #2563eb 0%, #4f46e5 55%, #7e22ce 100%); color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.06em">OPEN BETA</span>
+<h2 id="obt-title" style="margin: 4px 0 0; font-size: 26px; font-weight: 700; line-height: 1.35; letter-spacing: -0.02em; color: #1e293b">지금은 <span style="background: linear-gradient(90deg, #2563eb 0%, #4f46e5 55%, #7e22ce 100%); -webkit-background-clip: text; background-clip: text; color: transparent">무료 오픈 베타</span><br>기간입니다.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #64748b">정식 전환 후 첫 결제 시 할인 혜택을 드립니다.</p>
+<a href="start.html" style="margin-top: 20px; width: 100%; height: 52px; display: flex; align-items: center; justify-content: center; border-radius: 9999px; background: linear-gradient(90deg, #2563eb 0%, #4f46e5 55%, #7e22ce 100%); color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none; box-shadow: 0 10px 24px -10px rgba(79, 70, 229, 0.7)">무료체험 시작하기</a>
+</div>
+</div>
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; color: #ffffff; font-size: 16px; font-weight: 500; line-height: 1; text-decoration: none"><span style="display: block; line-height: 24px">홈으로 돌아가기</span><span aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 20px; height: 20px; border-radius: 9999px; background: #ffffff; color: #1e293b"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" style="display: block"><path d="M18 6 6 18M6 6l12 12" stroke="#94a3b8"></path></svg></span></a>
+</div>
+<div class="page" aria-hidden="true" inert style="filter: blur(8px); pointer-events: none; user-select: none">
+
+  <!-- GNB — 블로그와 동일. 「요금 안내」만 추가 -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html" aria-current="page">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main" id="main">
+    <img class="glow glow--1" src="images/glow-01.svg" alt="" aria-hidden="true">
+    <img class="glow glow--2" src="images/glow-02.svg" alt="" aria-hidden="true">
+    <img class="glow glow--3" src="images/glow-03.svg" alt="" aria-hidden="true">
+
+    <section class="hero">
+      <span class="block-label">요금 안내</span>
+      <h1 class="hero__headline">사용자 수가 아닌, 기업 기준 요금제</h1>
+      <p class="hero__subcopy">회사별 월 정액으로 운영되며, 추가 좌석만 과금됩니다.</p>
+      <div class="hero__actions">
+          <a class="pill pill--primary" href="/signup">무료 체험 시작하기</a>
+          <button type="button" class="pill pill--line" data-inq="">도입 문의하기</button>
+        </div>
+      <ul class="hero__facts">
+        <li><span class="ico ico--check" aria-hidden="true"></span>뷰어는 무료로 제공</li>
+        <li><span class="ico ico--check" aria-hidden="true"></span>14일 무료 체험</li>
+        <li><span class="ico ico--check" aria-hidden="true"></span><span class="ix-1"><p>필요한 만큼 좌석 추가</p></span></li>
+      </ul>
+    </section>
+
+    <section class="block" id="plans" aria-labelledby="plans-title" style="padding-top: 30px">
+      <div class="block__head block__head--row plan-bar">
+        
+        <div class="cycle gap-0" role="group" aria-label="결제 주기">
+          <button type="button" class="cycle__btn is-on" data-cycle="month" aria-pressed="true">월간 결제</button>
+          <button type="button" class="cycle__btn" data-cycle="year" aria-pressed="false">연간 결제 <span class="cycle-seal seal-box" aria-label="2개월 할인"><span class="cycle-seal__txt seal-txt-box"><b class="seal-b">2개월</b><i class="seal-i">할인</i></span></span></button>
+        </div>
+      </div>
+
+      <!-- 요금제 4종 — 슬랙 요금 페이지 구조 참고: 열마다 큰 금액 · 꽉 찬 버튼 · 체크 목록, 추천 열 전체 강조 -->
+      <div class="splan-wrap" style="padding-top: 20px">
+        <table class="splan rec-2 open-1 open-2 open-3 open-4">
+          <caption class="sr-only">요금제 4종 비교 (금액은 VAT 별도)</caption>
+          <thead>
+            <tr>
+              <th class="b-none" scope="col">
+                <span class="sp-tab">가장 인기 있는</span>
+                <span class="sp-name t-22">Start</span>
+                <span class="sp-for t-plan-desc">담당자 혼자 공고를 챙기는 회사</span>
+                <span class="sp-price mt-10"><b class="t-price" data-month="49,000" data-year="490,000">49,000</b><span class="pl-4" data-month="원/월" data-year="원 / 년">원/월</span></span>
+                <span class="sp-bill"><b data-month="매월 결제" data-year="">매월 결제</b> <s class="w-300" data-month="" data-year="588,000원"></s> <span class="sp-perk" style="font-weight: 300; color: #94a3b8; margin-top: 0px; margin-left: 4px" data-month="" data-year="연 98,000원 할인"></span></span>
+                <a class="sp-btn" href="/signup?plan=start">무료 체험 시작하기</a>
+              </th>
+              <th class="b-none" scope="col">
+                <span class="sp-tab ix-2">가장 인기 있는</span>
+                <span class="sp-name t-22">Standard / 선행 정보형</span>
+                <span class="sp-for t-plan-desc">사전규격부터 미리 챙기는 회사</span>
+                <span class="sp-price mt-10"><b class="t-price" data-month="129,000" data-year="1,290,000">129,000</b><span class="pl-4" data-month="원/월" data-year="원 / 년">원/월</span></span>
+                <span class="sp-bill"><b data-month="매월 결제" data-year="">매월 결제</b> <s class="w-300" data-month="" data-year="1,548,000원"></s> <span class="sp-perk t-faint" data-month="" data-year="연 258,000원 할인"></span></span>
+                <a class="sp-btn" href="/signup?plan=standard-pre">무료 체험 시작하기</a>
+              </th>
+              <th class="b-none" scope="col">
+                <span class="sp-tab">가장 인기 있는</span>
+                <span class="sp-name t-22">Standard / 결과형</span>
+                <span class="sp-for t-plan-desc">개찰·낙찰 결과까지 챙기는 회사</span>
+                <span class="sp-price mt-10"><b class="t-price" data-month="129,000" data-year="1,290,000">129,000</b><span class="pl-4" data-month="원/월" data-year="원 / 년">원/월</span></span>
+                <span class="sp-bill"><b data-month="매월 결제" data-year="">매월 결제</b> <s class="w-300" data-month="" data-year="1,548,000원"></s> <span class="sp-perk t-faint" data-month="" data-year="연 258,000원 할인"></span></span>
+                <a class="sp-btn" href="/signup?plan=standard-result">무료 체험 시작하기</a>
+              </th>
+              <th class="b-none" scope="col">
+                <span class="sp-tab">가장 인기 있는</span>
+                <span class="sp-name t-22">Pro</span>
+                <span class="sp-for t-plan-desc">선행 정보와 결과를 모두 챙기는 회사</span>
+                <span class="sp-price mt-10"><b class="t-price" data-month="299,000" data-year="2,990,000">299,000</b><span class="pl-4" data-month="원/월" data-year="원 / 년">원/월</span></span>
+                <span class="sp-bill"><b data-month="매월 결제" data-year="">매월 결제</b> <s class="w-300" data-month="" data-year="3,588,000원"></s> <span class="sp-perk t-faint" data-month="" data-year="연 598,000원 할인"></span></span>
+                <a class="sp-btn" href="/signup?plan=pro">무료 체험 시작하기</a>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="sp-group"><td><div class="cx"><div class="t-strong">등급 인원수</div></div></td><td class="b-none"><div class="cx"><div class="w-500">등급 인원수</div></div></td><td><div class="cx"><div class="w-500">등급 인원수</div></div></td><td><div class="cx"><div class="w-500">등급 인원수</div></div></td></tr>
+            <tr><td><div class="cx"><div>알림 프로필 2개</div></div></td><td class="b-none"><div class="cx"><div>알림 프로필 3개</div></div></td><td><div class="cx"><div>알림 프로필 3개</div></div></td><td><div class="cx"><div>알림 프로필 4개</div></div></td></tr>
+            <tr><td><div class="cx"><div>마스터 1명</div></div></td><td class="b-none"><div class="cx"><div>마스터 1명</div></div></td><td><div class="cx"><div>마스터 1명</div></div></td><td><div class="cx"><div>마스터 1명</div></div></td></tr>
+            <tr><td><div class="cx"><div>멤버 2명</div></div></td><td class="b-none"><div class="cx"><div>멤버 3명</div></div></td><td><div class="cx"><div>멤버 3명</div></div></td><td><div class="cx"><div>멤버 4명</div></div></td></tr>
+            <tr><td><div class="cx"><div>뷰어 무료</div></div></td><td class="b-none"><div class="cx"><div>뷰어 무료</div></div></td><td><div class="cx"><div>뷰어 무료</div></div></td><td><div class="cx"><div>뷰어 무료</div></div></td></tr>
+            <tr><td><div class="cx"><div>알림 받는 사람 2명</div></div></td><td class="b-none"><div class="cx"><div>알림 받는 사람 3명</div></div></td><td><div class="cx"><div>알림 받는 사람 3명</div></div></td><td><div class="cx"><div>알림 받는 사람 5명</div></div></td></tr>
+            <tr class="sp-group"><td><div class="cx"><div class="t-strong">알림유형</div></div></td><td class="b-none"><div class="cx"><div class="w-500">알림유형</div></div></td><td><div class="cx"><div class="w-500">알림유형</div></div></td><td><div class="cx"><div class="w-500">알림유형</div></div></td></tr>
+            <tr><td><div class="cx"><div>입찰공고</div></div></td><td class="b-none"><div class="cx"><div>입찰공고</div></div></td><td><div class="cx"><div>입찰공고</div></div></td><td><div class="cx"><div>입찰공고</div></div></td></tr>
+            <tr><td><div class="cx"><div>변경공고</div></div></td><td class="b-none"><div class="cx"><div>변경공고</div></div></td><td><div class="cx"><div>변경공고</div></div></td><td><div class="cx"><div>변경공고</div></div></td></tr>
+            <tr><td><div class="cx"><div>취소공고</div></div></td><td class="b-none"><div class="cx"><div>취소공고</div></div></td><td><div class="cx"><div>취소공고</div></div></td><td><div class="cx"><div>취소공고</div></div></td></tr>
+            <tr><td><div class="cx"><div>재공고</div></div></td><td class="b-none"><div class="cx"><div>재공고</div></div></td><td><div class="cx"><div>재공고</div></div></td><td><div class="cx"><div>재공고</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>사전규격</div></div></td><td class="b-none"><div class="cx"><div>사전규격</div></div></td><td class="n"><div class="cx"><div>사전규격</div></div></td><td><div class="cx"><div>사전규격</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>사전규격 의견</div></div></td><td class="b-none"><div class="cx"><div>사전규격 의견</div></div></td><td class="n"><div class="cx"><div>사전규격 의견</div></div></td><td><div class="cx"><div>사전규격 의견</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>사전규격 답변</div></div></td><td class="b-none"><div class="cx"><div>사전규격 답변</div></div></td><td class="n"><div class="cx"><div>사전규격 답변</div></div></td><td><div class="cx"><div>사전규격 답변</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>기초가격</div></div></td><td class="b-none"><div class="cx"><div>기초가격</div></div></td><td class="n"><div class="cx"><div>기초가격</div></div></td><td><div class="cx"><div>기초가격</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>예정가격</div></div></td><td class="n b-none"><div class="cx"><div>예정가격</div></div></td><td><div class="cx"><div>예정가격</div></div></td><td><div class="cx"><div>예정가격</div></div></td></tr>
+            <tr><td class="n"><div class="cx"><div>개찰결과</div></div></td><td class="n b-none"><div class="cx"><div>개찰결과</div></div></td><td><div class="cx"><div>개찰결과</div></div></td><td><div class="cx"><div>개찰결과</div></div></td></tr>
+            <tr class="sp-last"><td class="n"><div class="cx"><div>낙찰자공개</div></div></td><td class="n b-none"><div class="cx"><div>낙찰자공개</div></div></td><td><div class="cx"><div>낙찰자공개</div></div></td><td><div class="cx"><div>낙찰자공개</div></div></td></tr>
+            <tr class="sp-morerow sp-mrow"><td><button type="button" class="sp-mmore" aria-expanded="false" data-card="1"><span>더보기</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></td><td><button type="button" class="sp-mmore" aria-expanded="false" data-card="2"><span>더보기</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></td><td><button type="button" class="sp-mmore" aria-expanded="false" data-card="3"><span>더보기</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></td><td><button type="button" class="sp-mmore" aria-expanded="false" data-card="4"><span>더보기</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></td></tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div class="plans-foot ix-3">
+        <p class="plans-note" style="font-size: 12px; color: #94a3b8; font-weight: 300">*모든 금액은 VAT 별도입니다.&nbsp;</p><button type="button" class="quote-btn quote-btn--sq"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"></path><rect x="3" y="9" width="18" height="8" rx="2"></rect><path d="M6 14h12v7H6z"></path></svg><span>견적서 출력</span></button>
+        
+      </div>
+
+
+      
+
+      <div class="cmp" id="compare">
+        <h3 class="cmp__title ix-4"><button type="button" class="cmp__toggle" aria-expanded="false" aria-controls="cmp-body"><span>전체 기능 비교</span><svg class="cmp__chev" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></h3>
+        <div class="cmp__body is-closed" id="cmp-body"><div class="cmp__inner">
+        <div class="cmp__wrap b-none">
+        <table class="cmp__table rec-2">
+          
+          <thead><tr><th class="ix-5" scope="col"><br></th><th class="t-plan-name" scope="col">Start</th><th class="t-plan-name" scope="col">Standard / 선행 정보형</th><th class="t-plan-name" scope="col">Standard / 결과형</th><th class="t-plan-name" scope="col">Pro</th></tr></thead>
+          <tbody>
+            <tr class="cmp__group"><th class="cmp-head cmp-head--tight" scope="rowgroup" colspan="5">등급 인원수</th></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label c-muted">알림 프로필 수<span class="cmp__info" tabindex="0" aria-label="알림 프로필 수 설명"><span class="cmp__tip" role="tooltip">공고를 받을 조건(업종·지역·면허·금액대) 묶음을 몇 개까지 만들 수 있는지입니다</span></span></span></th><td class="t-13">2개</td><td class="t-13">3개</td><td class="t-13">3개</td><td class="t-13">4개</td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label c-muted">마스터 수<span class="cmp__info" tabindex="0" aria-label="마스터 수 설명"><span class="cmp__tip" role="tooltip">결제와 조직 설정을 맡는 마스터 계정 수입니다. 조직마다 1명입니다</span></span></span></th><td class="t-13">1명</td><td class="t-13">1명</td><td class="t-13">1명</td><td class="t-13">1명</td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label c-muted">멤버 수<span class="cmp__info" tabindex="0" aria-label="멤버 수 설명"><span class="cmp__tip" role="tooltip">마스터 외에 알림을 함께 받는 직원 수입니다</span></span></span></th><td class="t-13">1명</td><td class="t-13">2명</td><td class="t-13">2명</td><td class="t-13">4명</td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label c-muted">뷰어<span class="cmp__info" tabindex="0" aria-label="뷰어 설명"><span class="cmp__tip" role="tooltip">알림 내역을 보기만 하는 계정입니다. 요금 인원에 포함되지 않습니다</span></span></span></th><td class="t-13">무료</td><td class="t-13">무료</td><td class="t-13">무료</td><td class="t-13">무료</td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label c-muted">알림 받는 사람<span class="cmp__info" tabindex="0" aria-label="알림 받는 사람 설명"><span class="cmp__tip" role="tooltip">마스터와 멤버를 더한 총 인원입니다. 화면만 보는 뷰어는 무료로 세지 않습니다</span></span></span></th><td class="t-13">2명</td><td class="t-13">3명</td><td class="t-13">3명</td><td class="t-13">5명</td></tr>
+            <tr class="cmp__gap" aria-hidden="true"><td colspan="5"></td></tr>
+            <tr class="cmp__group"><th class="cmp-head cmp-head--tight" scope="rowgroup" colspan="5">알림 유형</th></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">입찰공고<span class="cmp__info" tabindex="0" aria-label="입찰공고 설명"><span class="cmp__tip" role="tooltip">새로 올라온 입찰 공고를 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">변경공고<span class="cmp__info" tabindex="0" aria-label="변경공고 설명"><span class="cmp__tip" role="tooltip">받은 공고의 내용이 바뀌면 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">취소공고<span class="cmp__info" tabindex="0" aria-label="취소공고 설명"><span class="cmp__tip" role="tooltip">받은 공고가 취소되면 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">재공고<span class="cmp__info" tabindex="0" aria-label="재공고 설명"><span class="cmp__tip" role="tooltip">유찰 등으로 다시 올라온 공고를 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">사전규격<span class="cmp__info" tabindex="0" aria-label="사전규격 설명"><span class="cmp__tip" role="tooltip">입찰공고 전에 공개되는 사전규격을 미리 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">사전규격 의견<span class="cmp__info" tabindex="0" aria-label="사전규격 의견 설명"><span class="cmp__tip" role="tooltip">사전규격에 의견이 등록되면 알려드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">사전규격 답변<span class="cmp__info" tabindex="0" aria-label="사전규격 답변 설명"><span class="cmp__tip" role="tooltip">사전규격에 답변이 등록되면 알려드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">기초 가격<span class="cmp__info" tabindex="0" aria-label="기초가격 설명"><span class="cmp__tip" role="tooltip">기초 가격이 등록되면 알려드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">예정 가격<span class="cmp__info" tabindex="0" aria-label="예정가격 설명"><span class="cmp__tip" role="tooltip">개찰 뒤 확정된 예정가격을 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">개찰결과<span class="cmp__info" tabindex="0" aria-label="개찰결과 설명"><span class="cmp__tip" role="tooltip">공고의 개찰결과가 나오면 알려드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">낙찰자공개<span class="cmp__info" tabindex="0" aria-label="낙찰자공개 설명"><span class="cmp__tip" role="tooltip">최종 낙찰자가 발표되면 알려 드립니다</span></span></span></th><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__n" role="img" aria-label="안 받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td><td class="t-13"><span class="cmp__y" role="img" aria-label="받음"></span></td></tr>
+            <tr class="cmp__gap" aria-hidden="true"><td colspan="5"></td></tr>
+            <tr class="cmp__group py-12"><th class="cmp-head" scope="rowgroup" colspan="5">판매가 <span style="font-size: 12px; font-weight: 300; color: #94a3b8; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 4px">*VAT 별도</span></th></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">월 판매가<span class="cmp__info" tabindex="0" aria-label="월 판매가 설명"><span class="cmp__tip" role="tooltip">월간결제 기준 한 달 요금입니다. VAT 별도입니다</span></span></span></th><td class="t-13">79,000원<span class="t-unit">/월</span></td><td class="t-13">158,000원<span class="t-unit">/월</span></td><td class="t-13">158,000원<span class="t-unit">/월</span></td><td class="t-13">316,000원<span class="t-unit">/월</span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">연 결제 무료 개월 수<span class="cmp__info" tabindex="0" aria-label="연 결제 무료 개월 수 설명"><span class="cmp__tip" role="tooltip">연간결제로 1년 치를 한 번에 내면 무료로 쓰는 개월 수입니다</span></span></span></th><td class="t-13">2개월</td><td class="t-13">2개월</td><td class="t-13">2개월</td><td class="t-13">2개월</td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">알림톡 상한<span class="cmp__info" tabindex="0" aria-label="알림톡 상한 직접 지정 설명"><span class="cmp__tip" role="tooltip">한 달에 받을 알림톡 수의 상한을 조직이 직접 정할 수 있는지입니다</span></span></span></th><td></td><td></td><td></td><td></td></tr>
+            <tr class="cmp__gap" aria-hidden="true"><td colspan="5"></td></tr>
+            <tr class="cmp__group py-12"><th class="cmp-head cmp-head--15" scope="rowgroup" colspan="5"><div class="row-6"><span class="t-16">부가상품</span> <span class="t-unit-faint">*VAT 별도</span><span class="t-unit-end">일할 계산</span><span class="cmp__info cmp__q ix-18" tabindex="0" role="button" aria-label="일할 계산 설명" style="display: inline-flex !important; background: none !important; visibility: visible !important; opacity: 1 !important"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.7c0 1.7-2.4 2.3-2.4 3.8"></path><path d="M12 17h.01"></path></svg><span class="cmp__tip" role="tooltip">이용 중에 부가상품을 추가하면, 다음 결제일까지 남은 날짜만큼만 나눠 계산해 청구합니다</span></span></div></th></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">멤버 1명 추가<span class="cmp__info" tabindex="0" aria-label="멤버 1명 추가 설명"><span class="cmp__tip" role="tooltip">포함 인원을 넘는 직원 1명당 붙는 월 요금입니다</span></span></span></th><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">알림 프로필 1개 추가<span class="cmp__info" tabindex="0" aria-label="프로필 1개 추가 설명"><span class="cmp__tip" role="tooltip">포함된 알림 프로필 수를 넘을 때 1개당 붙는 월 요금입니다</span></span></span></th><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td><td class="t-13">9,000원<span class="t-unit">/월</span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">선행 정보 묶음<span class="cmp__info" tabindex="0" aria-label="선행 정보 묶음 설명"><span class="cmp__tip" role="tooltip">사전규격 · 의견 · 답변 · 기초가격 4종을 더하는 월 요금입니다</span></span></span></th><td class="t-13">52,000원<span class="t-unit">/월</span></td><td class="t-13"><span class="cmp__na" aria-label="판매 안 함">-</span></td><td class="t-13">103,000원<span class="t-unit">/월</span></td><td class="t-13"><span class="cmp__na" aria-label="판매 안 함">-</span></td></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">결과 묶음<span class="cmp__info" tabindex="0" aria-label="결과 묶음 설명"><span class="cmp__tip" role="tooltip">예정가격 · 개찰결과 · 낙찰자공개 3종을 더하는 월 요금입니다</span></span></span></th><td class="t-13">52,000원<span class="t-unit">/월</span></td><td class="t-13">103,000원<span class="t-unit">/월</span></td><td class="t-13"><span class="cmp__na" aria-label="판매 안 함">-</span></td><td class="t-13"><span class="cmp__na" aria-label="판매 안 함">-</span></td></tr>
+            <tr class="cmp__gap" aria-hidden="true"><td colspan="5"></td></tr>
+            <tr class="cmp__group py-12"><th class="cmp-head" scope="rowgroup" colspan="5"><div class="row-6"><span class="t-16">연간 옵션</span> <span class="t-unit-faint">*VAT 별도</span><span class="t-unit-end">한 달 뒤 소진</span><span class="cmp__info cmp__q ix-18" tabindex="0" role="button" aria-label="한 달 뒤 소진 설명" style="display: inline-flex !important; background: none !important; visibility: visible !important; opacity: 1 !important"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.7c0 1.7-2.4 2.3-2.4 3.8"></path><path d="M12 17h.01"></path></svg><span class="cmp__tip" role="tooltip">구매한 날로부터 한 달이 지나면 남은 수량은 소진되어 사라집니다</span></span></div></th></tr>
+            <tr><th class="t-sub" scope="row"><span class="cmp__label">알림톡 1,000통 팩<span class="cmp__info" tabindex="0" aria-label="알림톡 1,000통 팩 설명"><span class="cmp__tip" role="tooltip">바쁜 달에 알림톡이 모자랄 때 1,000통을 더하는 요금입니다</span></span></span></th><td class="t-13">11,000원<span class="t-unit">/월</span></td><td class="t-13">11,000원<span class="t-unit">/월</span></td><td class="t-13">11,000원<span class="t-unit">/월</span></td><td class="t-13">11,000원<span class="t-unit">/월</span></td></tr>
+
+          </tbody>
+        </table>
+        </div>
+        </div></div>
+      </div>
+
+      <!-- 도입 문의 · 견적 문의 카드 -->
+      <div class="inq">
+        
+        
+      </div>
+
+    </section>
+
+    <section class="block pt-0" aria-labelledby="ask-title">
+      <div class="askband" style="background-color: #2563eb; border-style: none">
+        <div class="askband__text">
+          <h2 class="askband__title" id="ask-title">프로보다 큰 규모가 필요한가요?</h2>
+          <p class="askband__desc t-16">직원 수와 알림 발송량, 서류함 용량을 회사 규모에 맞춰 함께 정합니다. 담당자에게 문의해 보세요.</p>
+        </div>
+        <button type="button" class="pill pill--line pill--ask" data-inq="">도입 문의하기</button>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="terms-title">
+      <div class="block__head">
+        <div class="faq__head">
+        <span class="block-label">규모에 맞춰 확장</span>
+        <h2 class="block__title t-40" id="terms-title">더 많은 구성원과 함께, 무료로 경험하세요</h2>
+      </div>
+      </div>
+      <div class="tcards">
+        <article class="tcard tcard--seat">
+          <div class="tcard__text">
+            <span class="tcard__tag ix-6">인원 추가</span>
+            <h3 class="tcard__title">직원이 요금제 인원보다 많아지면</h3>
+            <div class="tcard__body w-500"><p>인원이 다 차면 초대가 막힙니다. 추가 인원만큼 부가 상품을 결제하면 <br>바로 다시 초대할 수 있습니다. 화면만 보는 뷰어는 과금 인원에서 제외됩니다</p></div>
+            <p class="tcard__gain w-600">필요한 만큼 좌석을 추가하면 됩니다</p>
+          </div>
+          <div class="tcard__visual">
+            <div class="tpanel" role="img" aria-label="예시 화면: 알림 받는 직원 6명 중 기본 포함 4명, 추가 인원 2명, 뷰어 1명">
+              <p class="tpanel__caption">팀원 현황 · 인원 추가</p>
+              
+              <div class="trow trow--bar">
+                <div class="seatbar"><span class="seatbar__in" style="width:66.67%"></span><span class="seatbar__over" style="width: 16.67%; background-color: #C7D2FE"></span><span class="seatbar__over seatbar__over--2" style="width: 16.66%; background-color: #818cf8"></span></div>
+                <div class="seatbar__legend"><span><i class="dot dot--in"></i><span class="ix-7"><span class="seatbar__member">멤버 3명</span></span></span><span><i class="dot dot--over" style="background-color: rgb(199, 210, 254)"></i>뷰어&nbsp;</span><span><i class="dot dot--over2"></i>추가 인원</span></div>
+              </div>
+              <div class="trow"><span class="w-400">화면만 보는 (뷰어)</span><span class="spacer"></span><span class="trow__ok" style="color: #2563EBAA">추가금 없음</span></div>
+              <div class="trow"><span class="w-400">맴버 추가 (부가상품)</span><span class="spacer"></span><span class="trow__ok" style="color: #4338CA">추가금 발생</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tcard tcard--trial">
+          <div class="tcard__visual">
+            <div class="tpanel tpanel--gap-10" role="img" aria-label="예시 화면: 체험 5일째 계정">
+              <p class="tpanel__caption">결제 및 구독 · 무료 체험 5일째</p>
+              <div class="tbubble">
+                <p class="tbubble__when">남은 기간</p>
+                <p class="tbubble__title">9일 남음 · 프로 등급 모든 기능 사용 중</p>
+              </div>
+              <div class="tbubble">
+                <p class="tbubble__when">체험 중 만든 설정</p>
+                <p class="tbubble__title">알림 프로필 · 팀원 · 서류함은 구독해도 그대로 이어집니다</p>
+              </div>
+              <div class="tbubble">
+                <p class="tbubble__when">무료 체험이 끝나면</p>
+                <p class="tbubble__title">구독하기 전까지 알림이 멈춥니다</p>
+              </div>
+            </div>
+          </div>
+          <div class="tcard__text">
+            <span class="tcard__tag">무료 체험</span>
+            <h3 class="tcard__title">14일 무료 체험</h3>
+            <p class="tcard__body w-500">가입하면 14일 동안 가장 높은 프로 등급의 모든 기능을 무료로 써 볼 수 있습니다. <br>체험이 끝나도 자동 결제가 되지 않습니다.<br></p>
+            <p class="tcard__gain" style="font-weight: 600; color: #4338CA">체험이 끝나면 회사에 맞는 등급을 결정합니다</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="vs-title">
+      <div class="block__head">
+        <div class="faq__head">
+        <span class="block-label">직접 검색 vs 다입찰</span>
+        <h2 class="block__title t-40" id="vs-title">입찰 정보, 찾는 방식부터 달라집니다.</h2>
+      </div>
+        
+      </div>
+      <div class="vs3" aria-label="직접 찾을 때와 다입찰 비교">
+        <div class="vs3__card vs3__card--manual ix-8">
+          <span class="vs3__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+          <h3 class="vs3__mtitle">직접 찾을 때</h3>
+          
+          <ul class="vs3__list gap-14">
+            <li class="t-15"><b class="c-muted">놓친 공고</b> 검색어에 걸리지 않으면 그대로 지나갑니다</li>
+            <li class="t-15"><b class="c-muted">담당자 부재</b> 휴가·출장 기간이 그대로 비어 있습니다</li>
+            <li class="t-15"><b class="c-muted">인수인계</b> 검색 조건이 그 사람 머릿속에 있습니다</li>
+            <li class="t-15"><b class="c-muted">팀 공유</b> 링크를 메신저로 다시 돌립니다</li>
+          </ul>
+          <div class="vs3__foot"><span class="vs3__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"></path></svg></span><b class="t-18">담당자 1명에 의존,&nbsp;주 5시간 이상 소요</b></div>
+        </div>
+        <div class="vs3__card vs3__card--ours ix-9">
+          <span class="vs3__icon" aria-hidden="true"><img class="ix-19" src="images/dabid-symbol.png" alt=""></span>
+          <h3 class="vs3__mtitle">다입찰</h3>
+          
+          <ul class="vs3__list gap-14">
+            <li class="t-15"><b class="c-primary">놓친 공고</b> 업종·지역·면허 조건에 맞는 공고만 골라 보냅니다</li>
+            <li class="t-15"><b class="c-primary">담당자 부재</b> 팀원 누구나 알림톡으로 함께 받습니다</li>
+            <li class="t-15"><b class="c-primary">인수인계</b> 알림 조건이 회사 계정에 남습니다</li>
+            <li class="t-15"><b class="c-primary">팀 공유</b> 언제 누구에게 갔는지 기록이 남습니다</li>
+          </ul>
+          <div class="vs3__foot"><span class="vs3__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"></path></svg></span><b class="t-18">조건만 정하면,&nbsp;팀 전체가 자동으로 받습니다</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title" style="padding-top: 72px">
+      <div class="faq__head">
+        <span class="block-label">자주 묻는 질문</span>
+        <h2 class="faq__title" id="faq-title">결제 전에 자주 하는 질문</h2>
+      </div>
+      <div class="acc">
+      <details class="acc__item" open>
+        <summary class="acc__q">보기만 하는 직원은 정말 무료인가요?</summary>
+        <p class="acc__a">네. 알림을 받지 않고 화면만 보는 직원(뷰어)은 요금 인원에 넣지 않습니다. 뷰어 좌석 상한까지만 초대할 수 있습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">직원이 늘면 바로 막히나요?</summary>
+        <p class="acc__a">기본 인원이 다 차면 새 초대가 막히고 '유상 좌석 추가' 안내가 나옵니다. 좌석을 사면 바로 적용되어 이번 결제 주기의 남은 일수만큼만 청구되고, 다음부터는 기본 요금과 같은 날 함께 결제됩니다. 자동으로 결제되지 않습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">등급을 낮추면 넘친 자료는 어떻게 되나요?</summary>
+        <p class="acc__a">지우지 않습니다. 기존 자료는 그대로 보고 내려받을 수 있고, 새로 만드는 것만 막힙니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">중간에 등급을 바꾸면요?</summary>
+        <p class="acc__a">올리면 바로 적용되고 남은 기간만큼 날짜로 나눠 계산합니다. 내리면 다음 결제일부터 적용됩니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">환불 규정은 어디서 보나요?</summary>
+        <p class="acc__a"><a href="/terms/paid">유료 이용약관</a>에서 전문을 볼 수 있습니다. 결제 관련 안내는 <a href="/guide/billing">가이드</a>에 더 있습니다.</p>
+      </details>
+    </div>
+  </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing__inner">
+        <h2 class="closing__title" id="closing-title">다입찰 모든 기능을<br>14일 동안 무료로 체험해보세요</h2>
+        
+        <div class="hero__actions">
+          <a class="pill pill--primary" href="/signup">무료 체험 시작하기</a>
+          <button type="button" class="pill pill--line" data-inq="">도입 문의하기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 도입 문의 모달 -->
+    <div class="qm iq" hidden role="dialog" aria-modal="true" aria-labelledby="iq-title">
+      <div class="qm__dim"></div>
+      <div class="qm__box iq__box ix-10">
+        <div class="qm__head row-end">
+          
+          <button type="button" class="qm__x" aria-label="닫기"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+        </div><h3 class="qm__title ix-11" id="iq-title">도입 문의</h3>
+        
+        <div class="iq__form">
+          
+          <div class="iq__grid ix-12">
+            <label class="iq__field ix-13"><span class="iq__label t-strong">회사명<em>*</em></span><input class="r-12" type="text" required="" placeholder="(주)다입찰"></label>
+            <label class="iq__field ix-14"><span class="iq__label t-strong">담당자 이름<em>*</em></span><input class="r-12" type="text" required="" placeholder="홍길동"></label>
+            <label class="iq__field ix-15"><span class="iq__label t-strong">이메일<em>*</em></span><input class="r-12" type="email" required="" placeholder="name@company.com"></label>
+            <label class="iq__field ix-14"><span class="iq__label t-strong">연락처<em>*</em></span><input class="r-12" type="tel" required="" placeholder="010-0000-0000"></label>
+          </div>
+          <fieldset class="qm__group iq__field mb-20">
+            <legend class="iq__label t-strong">사용 예정 인원 <i class="t-note">선택</i></legend>
+            <div class="iq__chips ix-16">
+              <label class="qm__opt"><input type="radio" name="iqsize"><span><b>1~3명</b></span></label>
+              <label class="qm__opt"><input type="radio" name="iqsize"><span><b>4~10명</b></span></label>
+              <label class="qm__opt"><input type="radio" name="iqsize"><span><b>11명 이상</b></span></label>
+            </div>
+          </fieldset>
+          <label class="iq__field mb-20"><span class="iq__label c-ink">문의 내용 <i class="t-note">선택</i></span><textarea rows="4" placeholder="궁금한 점이나 필요한 기능을 적어 주세요"></textarea></label>
+          <div class="iq__agree" style="background-color: #ffffff; padding-right: 0px; padding-left: 0px; padding-bottom: 0px; padding-top: 0px; border-radius: 0px">
+            <label class="iq__check gap-0"><span style="box-sizing: border-box; display: flex; flex-direction: row; gap: 12px"><input type="checkbox" required=""><span style="box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="iq__grow w-500">개인정보 수집 및 이용에 동의합니다&nbsp;<em>*</em></span><button type="button" class="iq__more c-faint">개인정보 처리 방침 보기 ›</button></span></span></label>
+            
+            
+          </div>
+          <div class="qm__foot" style="margin-top: 16px">
+            <button type="button" class="qm__btn qm__btn--line">취소</button>
+            <button type="button" class="qm__btn qm__btn--primary">문의 보내기</button>
+          </div>
+        </div>
+        <div class="iq__done pt-0">
+          <span class="iq__done-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+          <p class="iq__done-title t-24">문의가 접수되었습니다</p>
+          <p class="iq__lead c-ink">담당자가 확인 후 남겨 주신 연락처로 연락드립니다</p>
+          <div class="qm__foot"><button type="button" class="qm__btn qm__btn--primary">확인</button></div>
+        </div>
+      </div>
+    </div>
+<!-- 개인정보 처리방침 전문 — 다입찰 앱 회원가입(.bc-adlg)과 같은 모양 -->
+<div class="pv-dim"></div>
+<div class="pv" role="dialog" aria-modal="true" aria-label="개인정보처리방침">
+  <div class="pv__hd"><h2>개인정보처리방침</h2><div class="pv__lead">시행 2026-04-16 · 버전 2026-04-16</div></div>
+  <div class="pv__bd">
+    <section class="pv__sec"><h3>1. 수집하는 개인정보 항목</h3><ul><li>회원가입 및 계정관리: 이메일, 비밀번호(암호화 저장), 이름, 계정유형, 회사명 또는 상호</li><li>이용자 프로필 및 관심정보: 연령대, 우편번호, 기본주소, 상세주소, 참고항목, 주요 관심 입찰 유형, 주요 사업영역, 담당업무, 관심 키워드</li><li>알림 수신 및 인증: 전화번호, 전화번호 인증 정보, 이메일 인증 정보</li><li>서비스 이용과정에서 생성되는 정보: 로그인 기록, 접속 로그, 메시지 액션 로그, 키워드 및 알림 설정 정보</li></ul></section>
+    <section class="pv__sec"><h3>2. 개인정보의 처리 목적</h3><ul><li>회원 식별, 본인확인, 로그인 및 계정관리</li><li>공공입찰 알림, 리마인드, 메시지 발송 및 수신 이력 관리</li><li>관심 키워드 및 알림 설정 기반 맞춤형 공고 정보 제공</li><li>서비스 품질 개선, 운영 안정화, 부정이용 방지, 민원처리</li></ul></section>
+    <section class="pv__sec"><h3>3. 개인정보의 보유 및 이용기간</h3><ul><li>회원정보: 회원 탈퇴 시까지 보유하며, 탈퇴 후에는 관계 법령 또는 내부 운영 기준에 따라 필요한 범위에서만 보관합니다.</li><li>키워드, 관심분야, 전화번호 및 알림 설정 정보: 회원 탈퇴 또는 사용자가 직접 삭제할 때까지 보관합니다.</li><li>이메일 인증정보: 인증 완료 또는 유효기간 만료 시점까지 처리되며, 인증 목적이 종료된 후 별도 운영 기준에 따라 삭제 또는 비활성 처리됩니다.</li><li>접속 로그 등 서비스 이용기록: 관계 법령 및 보안 운영 목적에 따라 일정 기간 보관할 수 있습니다.</li></ul></section>
+    <section class="pv__sec"><h3>4. 개인정보의 제3자 제공</h3><p>회사는 회원의 개인정보를 원칙적으로 외부에 제공하지 않습니다. 다만, 회원의 별도 동의가 있거나 관계 법령에 따라 제공 의무가 있는 경우에는 예외로 합니다.</p></section>
+    <section class="pv__sec"><h3>5. 개인정보 처리의 위탁</h3><p>회사는 서비스 운영 과정에서 이메일 인증 메일 발송, 알림 메시지 발송 등 일부 기능을 외부 솔루션 또는 인프라를 통해 처리할 수 있습니다.</p><p>실제 위탁이 발생하는 경우 회사는 관련 법령에 따라 수탁자 및 위탁업무 내용을 서비스 화면 또는 본 방침을 통해 고지합니다.</p></section>
+    <section class="pv__sec"><h3>6. 정보주체의 권리와 행사방법</h3><ul><li>회원은 언제든지 본인의 개인정보 열람, 정정, 삭제, 처리정지를 요청할 수 있습니다.</li><li>회원은 서비스 내 계정 정보, 키워드, 전화번호, 알림 설정 등을 직접 변경하거나 삭제할 수 있습니다.</li><li>법령상 보존이 필요한 정보는 요청이 있더라도 즉시 삭제되지 않을 수 있습니다.</li></ul></section>
+    <section class="pv__sec"><h3>7. 개인정보의 파기절차 및 방법</h3><p>회사는 개인정보의 처리 목적이 달성되었거나 보유기간이 경과한 경우 지체 없이 해당 개인정보를 파기합니다.</p><p>전자적 파일 형태의 정보는 복구가 어려운 방식으로 삭제하며, 출력물 등은 분쇄 또는 소각 등의 방법으로 파기합니다.</p></section>
+    <section class="pv__sec"><h3>8. 개인정보의 안전성 확보조치</h3><ul><li>비밀번호 등 중요정보의 암호화 저장</li><li>접근권한 최소화 및 관리자 권한 통제</li><li>접속 기록 및 주요 행위 로그 관리</li><li>보안 업데이트, 시스템 점검, 비정상 접근 모니터링</li></ul></section>
+    <section class="pv__sec"><h3>9. 개인정보 보호 관련 문의</h3><p>개인정보 보호와 관련한 문의, 열람청구, 정정·삭제 요청, 기타 불만처리는 서비스 운영 채널 또는 서비스 내 안내된 문의 경로를 통해 접수할 수 있습니다.</p><p>회사는 접수된 요청을 관계 법령 및 내부 절차에 따라 신속하게 처리하도록 노력합니다.</p></section>
+  </div>
+  <div class="pv__ft"><button type="button" class="pv__btn">닫기</button></div>
+</div>
+
+
+    <!-- 견적서 출력 모달 -->
+    <div class="qm qm--quote" hidden role="dialog" aria-modal="true" aria-labelledby="qm-title">
+      <div class="qm__dim"></div>
+      <div class="qm__box" style="padding-top: 32px; padding-right: 32px; padding-bottom: 32px; padding-left: 32px">
+        <div class="qm__head row-end">
+          
+          <button type="button" class="qm__x" aria-label="닫기"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+        </div><h3 class="qm__title" id="iq-title" style="font-weight: 600; margin-bottom: 32px; text-align: center; font-size: 24px; margin-top: 10px">견적서 출력</h3>
+        <div class="qm__group qm__noprint">
+          <label class="qm__legend ix-17" for="qplan-select">견적 받을 요금제</label>
+          <div class="qm__select">
+            <select class="w-400" id="qplan-select" name="qplan">
+              <option value="1">Start · 월 49,000원</option>
+              <option value="2" selected="">Standard / 선행 정보형 · 월 129,000원</option>
+              <option value="3">Standard / 결과형 · 월 129,000원</option>
+              <option value="4">Pro · 월 299,000원</option>
+            </select>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </div>
+        </div>
+        <fieldset class="qm__group qm__noprint">
+          <legend class="qm__legend" style="font-size: 13px; font-weight: 500">결제 주기</legend>
+          <div class="qm__opts qm__opts--2">
+            <label class="qm__opt"><input type="radio" name="qcycle" value="month" checked><span class="px-12"><b class="w-500">월간 결제</b><i>1개월</i></span></label>
+            <label class="qm__opt"><input type="radio" name="qcycle" value="year"><span class="px-12"><b class="w-500">연간 결제</b><i>2개월 할인</i></span></label>
+          </div>
+        </fieldset>
+        <div class="qm__sheet" style="margin-bottom: 0px; margin-top: 0px; padding-top: 20px; padding-right: 20px; padding-bottom: 20px; padding-left: 20px">
+          <div class="qs__top" style="padding-bottom: 8px"><p class="qs__doc" style="font-size: 16px; font-weight: 600">견적서</p></div>
+          
+          <table class="qs__table">
+            <tbody>
+              <tr><th class="t-12" scope="row">요금제</th><td class="t-13" data-q="name">Standard / 선행 정보형</td></tr>
+              <tr><th class="t-12" scope="row">결제 주기</th><td class="t-13" data-q="cycle">연간 결제 (12개월)</td></tr>
+              <tr><th class="t-12" scope="row">정가</th><td class="t-13" data-q="list">1,548,000원</td></tr>
+              <tr><th class="t-12" scope="row">할인</th><td class="t-13" data-q="disc">− 258,000원 (2개월)</td></tr>
+              <tr><th class="t-12" scope="row">공급가액</th><td class="t-13" data-q="supply">1,290,000원</td></tr>
+              <tr><th class="t-12" scope="row">부가세 (10%)</th><td class="t-13" data-q="vat">129,000원</td></tr>
+              <tr class="qs__total"><th class="t-14b" scope="row">합계</th><td class="t-14b" data-q="total">1,419,000원</td></tr>
+            </tbody>
+          </table>
+          
+        </div>
+        <div class="qm__foot qm__noprint">
+          <button type="button" class="qm__btn qm__btn--line">닫기</button>
+          <button type="button" class="qm__btn qm__btn--primary">견적서 출력</button>
+        </div>
+      
+</div>
+    </div>
+
+  </main>
+
+  <!-- Footer — 블로그와 동일. 제품 칸에 「요금 안내」 「공지사항」 추가 -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#" onclick="alert('PMS 준비중입니다'); return false;">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html" aria-current="page">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+<script src="js/pricing-base.js"></script>
+<script src="js/pricing.js"></script>
+</body>
+</html>

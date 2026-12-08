@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>시작하기 | 다입찰</title>
+<meta name="description" content="준비하실 건 사업자번호 하나입니다. 소재지 · 보유 면허 · 업무 구분은 자동으로 채워집니다.">
+<link rel="stylesheet" href="css/start.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.feature__visual.pv{padding:18px 20px;border-radius:12px;gap:var(--space-2,8px)}.pv .nc-list{gap:var(--space-2,8px)!important}.pv .nc{box-sizing:border-box;padding:12px 14px;border-radius:12px;min-height:78px}.pv .nc__title{font-size:14px;line-height:1.4}
+.pv{display:flex;flex-direction:column;gap:12px;background:#eff6ff;border-radius:16px;padding:20px;box-sizing:border-box;overflow:hidden;align-items:stretch;justify-content:flex-start}.pv__label{margin:0;font-size:13px;font-weight:700;color:#111827}.nc-list{display:flex;flex-direction:column;gap:2px;width:100%;min-height:0;overflow:hidden}.nc{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border-default,#e5e7eb);border-radius:10px;padding:12px 12px 12px 14px}.nc__check{flex:none;width:16px;height:16px;margin-top:2px;border:1.5px solid #6b7280;border-radius:4px;box-sizing:border-box}.nc__body{flex:1;min-width:0}.nc__row{display:flex;align-items:center;justify-content:space-between;gap:12px}.nc__txt{display:flex;flex-direction:column;min-width:0}.nc__title{margin:0 0 3px;font-size:13px;font-weight:700;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nc__meta{margin:4px 0 0;font-size:11px;color:#6b7280}.nc__badge{flex:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #dbeafe;color:#1d4ed8;font-size:12px;font-weight:600;white-space:nowrap}
+.gnb__dropdown{padding:6px}.gnb__ddrow{border-radius:4px}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (501:1673) · Menu=NoPricing
+       01.Main / 02.활용 사례 와 동일 마크업
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html" aria-current="page">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — section-hero (512:2116)
+       배경 글로우 3개는 absolute. 디자인 좌표 그대로 배치
+       ==================================================================== -->
+  <section class="hero">
+    <img class="hero__glow hero__glow--1" src="images/glow-01-start.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--2" src="images/glow-02-product.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--3" src="images/glow-03-product.svg" alt="" aria-hidden="true">
+
+    <div class="hero__cta">
+      <span class="block-label block-label--outline">시작하기</span>
+      <h1 class="hero__headline">사업자번호 하나만 준비하세요</h1>
+      <p class="hero__subcopy">사업자번호만 넣으시면 나머지는 채워집니다.</p>
+      <a class="btn-primary" href="/signup">가입 시작 →</a>
+    </div>
+
+    <!-- mock-window (512:2148) — 제품 화면 목업 -->
+    <div class="mock" role="img" aria-label="사업자번호로 채워진 정보와 공고 판정 화면 예시">
+      <div class="mock__topbar" aria-hidden="true">
+        <img class="mock__dot" src="images/dot-red.svg" alt="">
+        <img class="mock__dot" src="images/dot-yellow.svg" alt="">
+        <img class="mock__dot" src="images/dot-green.svg" alt="">
+      </div>
+
+      <div class="mock__body">
+        <!-- 좌 — auto-filled (512:2154) -->
+        <div class="autofill">
+          <p class="mock__caption">사업자번호로 채워진 정보</p>
+
+          <div class="autofill__bizno">123-45-67890</div>
+
+          <div class="autofill__row"><span class="autofill__key">소재지</span>
+            <span class="autofill__gap"></span>
+            <span class="pill"><p data-pm-slice="1 1 []">서울특별시 ○○구</p></span>
+          </div>
+          <div class="autofill__row">
+            <span class="autofill__key">보유 면허</span>
+            <span class="autofill__gap"></span>
+            <span class="pill">3건</span>
+          </div>
+          <div class="autofill__row">
+            <span class="autofill__key">업무 구분</span>
+            <span class="autofill__gap"></span>
+            <span class="pill">용역</span>
+          </div>
+          <div class="autofill__row">
+            <span class="autofill__key">본사 · 지사</span>
+            <span class="autofill__gap"></span>
+            <span class="pill">본사</span>
+          </div>
+        </div>
+
+        <!-- 우 — judge (512:2178) -->
+        <div class="judge">
+          <p class="mock__caption">이 공고, 받으시겠어요?</p>
+
+          <div class="judge__notice judge__notice--active">
+            <p class="judge__title">△△공단 통합홈페이지 개편 및 유지관리</p>
+            <p class="judge__meta">△△공단 · 용역</p>
+            <div class="judge__ox">
+              <span class="ox ox--on">받고 싶음</span>
+              <span class="ox">아니요</span>
+            </div>
+          </div>
+
+          <div class="judge__notice">
+            <p class="judge__title">□□군 업무시스템 클라우드 전환 사업</p>
+            <p class="judge__meta">조달청 · 용역</p>
+            <div class="judge__ox">
+              <span class="ox">받고 싶음</span>
+              <span class="ox">아니요</span>
+            </div>
+          </div>
+
+          <div class="judge__notice">
+            <p class="judge__title">○○시 통합관제센터 CCTV 장비 구매·설치</p>
+            <p class="judge__meta">○○시청 · 물품</p>
+            <div class="judge__ox">
+              <span class="ox">받고 싶음</span>
+              <span class="ox">아니요</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. Band — section-band (501:1691)
+       ==================================================================== -->
+  <section class="band">
+    <h2 class="band__headline">
+      공고 이름으로 고르지 않습니다.<br class="br-pc">
+      <span class="band__accent">실제 공고를 보며</span> 조건이 만들어집니다.
+    </h2>
+    <p class="band__sub">
+      조달 공고 이름을 보고 “우리 것이 무엇인가”를 가려내기는 쉽지 않습니다.<br>
+      그래서 이름을 고르게 하지 않고, 받고 싶은지만 표시하시게 합니다.
+    </p>
+  </section>
+
+  <!-- ====================================================================
+       3. 무엇이 달라지나 — section-changes (501:1692)
+       ==================================================================== -->
+  <section class="changes">
+    <div class="section-head">
+      <span class="chip chip--indigo">무엇이 달라지나</span>
+      <h2 class="section-head__title">
+        사업자번호 하나로<br class="br-pc">
+        <span class="section-head__accent">여기까지</span> 됩니다
+      </h2>
+    </div>
+
+    <div class="grid">
+      <div class="grid__row">
+
+        <!-- feature 1 (503:1709) -->
+        <article class="feature feature--blue">
+          <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><h3 class="feature__title" style="font-weight: 600; font-size: 20px">사업자번호 하나로 시작합니다</h3><p class="feature__desc" style="font-size: 14px">소재지 · 보유 면허 · 업무 구분이 자동으로 채워집니다.<br></p></div>
+          
+          <div class="feature__visual feature__visual--rows">
+            <div class="kv">
+              <span class="kv__key">소재지</span>
+              <span class="kv__gap"></span>
+              <span class="chip chip--brand"><p data-pm-slice="1 1 []">서울특별시 ○○구</p></span>
+            </div>
+            <div class="kv">
+              <span class="kv__key">보유 면허</span>
+              <span class="kv__gap"></span>
+              <span class="chip chip--brand">3건</span>
+            </div>
+            <div class="kv">
+              <span class="kv__key">업무 구분</span>
+              <span class="kv__gap"></span>
+              <span class="chip chip--brand">용역</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- feature 2 (503:1728) -->
+        <article class="feature feature--indigo">
+          <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><h3 class="feature__title" style="font-weight: 600; font-size: 20px">하나만 고르면 됩니다</h3><p class="feature__desc" style="font-size: 14px">회사에 맞는 출발점 하나만 보여 드립니다.</p></div>
+          
+          <div class="feature__visual feature__visual--options">
+            <div class="opt opt--on">회사에 맞는 출발점</div>
+            <div class="opt">다른 방법</div>
+            <div class="opt">다른 방법</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid__row">
+
+        <!-- feature 3 (503:1739) -->
+        <article class="feature feature--purple" style="background-color: #eff6ff">
+          <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><h3 class="feature__title" style="font-weight: 600; font-size: 20px">공고를 몰라도 조건이 만들어집니다</h3><p class="feature__desc" style="font-size: 14px">실제 공고에 받고 싶은지만 표시하시면 그 판정이 그대로 조건이 됩니다.</p></div>
+          
+          <div class="feature__visual feature__visual--cards">
+            <div class="mini mini--active" style="border-color: #2563eb">
+              <p class="mini__title">공공데이터 개방 플랫폼 운영 용역</p>
+              <div class="mini__ox">
+                <span class="chip chip--sel" style="background-color: #2563eb">받고 싶음</span>
+                <span class="chip chip--mute">아니요</span>
+              </div>
+            </div>
+            <div class="mini">
+              <p class="mini__title">청사 시설관리 용역</p>
+              <div class="mini__ox">
+                <span class="chip chip--mute">받고 싶음</span>
+                <span class="chip chip--mute">아니요</span>
+              </div>
+            </div>
+          </div>
+        </article><article class="feature feature--slate">
+          <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><h3 class="feature__title" style="font-weight: 600; font-size: 20px">처음부터 다시 만들지 않습니다</h3><p class="feature__desc" style="font-size: 14px">쓰시던 키워드를 넣어 보고, 저장하기 전에 예상 건수를 보실 수 있습니다.</p></div>
+          
+          <div class="feature__visual pv" style="background-color: #FFFFFF">
+            
+            <div class="nc-list" style="gap: 8px">
+              <div class="nc" style="height: 82px"><span class="nc__check" aria-hidden="true"></span><div class="nc__body"><div class="nc__row"><div class="nc__txt"><p class="nc__title">AI 모델 학습·운영용 고성능 데이터</p><p class="nc__meta">쓰시던 키워드 · 낙찰 6건</p></div><span class="nc__badge" style="background-color: #EFF6FF">월 20건</span></div></div></div>
+              <div class="nc" style="height: 82px"><span class="nc__check" aria-hidden="true"></span><div class="nc__body"><div class="nc__row"><div class="nc__txt"><p class="nc__title">고성능 AI GPU 서버 구매</p><p class="nc__meta">쓰시던 키워드 · 낙찰 2건</p></div><span class="nc__badge" style="background-color: #EFF6FF">월 11건</span></div></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- feature 4 (503:1757) -->
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. 입력하는 것 — section-deep-01 (501:1693)
+       ==================================================================== -->
+  <section class="deep deep--01">
+    <div class="deep__box deep__box--blue">
+      <div class="deep__copy">
+        <span class="chip chip--white">입력하는 것</span>
+        <h2 class="deep__title">사업자번호</h2>
+        <p class="deep__desc">이것 하나만 넣으시면 됩니다. 소재지 · 보유 면허 · 업무 구분이<br>
+          공공 데이터에서 채워지고, 프로필 화면에서 고치실 수 있습니다.
+        </p>
+        
+      </div>
+
+      <div class="deep__visual">
+        <p class="deep__caption">사업자번호</p>
+        <div class="deep__field">123-45-67890</div>
+        <div class="deep__row"><span class="deep__key">소재지</span>
+          <span class="deep__gap"></span>
+          <span class="chip chip--brand-sm"><p data-pm-slice="1 1 []">서울특별시 ○○구</p></span>
+        </div>
+        <div class="deep__row">
+          <span class="deep__key">보유 면허</span>
+          <span class="deep__gap"></span>
+          <span class="chip chip--brand-sm">3건</span>
+        </div>
+        <div class="deep__row">
+          <span class="deep__key">업무 구분</span>
+          <span class="deep__gap"></span>
+          <span class="chip chip--brand-sm">용역</span>
+        </div>
+        <div class="deep__row">
+          <span class="deep__key">본사 · 지사</span>
+          <span class="deep__gap"></span>
+          <span class="chip chip--brand-sm">본사</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. 고르는 것 — section-deep-02 (501:1694)
+       ==================================================================== -->
+  <section class="deep deep--02">
+    <div class="deep__box deep__box--purple">
+      <div class="deep__copy">
+        <span class="chip chip--white-indigo">고르는 것</span>
+        <h2 class="deep__title">받고 싶음 / 아니요</h2>
+        <p class="deep__desc deep__desc--dark">공고 이름을 고르지 않습니다. 실제 공고를 보여 드리고 <br>받고 싶은지만 표시하시면, 그 판정이 그대로 조건이 됩니다.
+        </p>
+        
+      </div>
+
+      <div class="deep__visual deep__visual--bordered">
+        <div class="pick pick--active">
+          <p class="pick__title">공공데이터 개방 플랫폼 운영 용역</p>
+          <p class="pick__meta">경기도 고양시 · 용역</p>
+          <div class="pick__ox">
+            <span class="chip chip--sel">받고 싶음</span>
+            <span class="chip chip--mute">아니요</span>
+          </div>
+        </div>
+        <div class="pick">
+          <p class="pick__title">청사 시설관리 용역</p>
+          <p class="pick__meta">조달청 · 용역</p>
+          <div class="pick__ox">
+            <span class="chip chip--mute">받고 싶음</span>
+            <span class="chip chip--mute">아니요</span>
+          </div>
+        </div>
+        <div class="pick">
+          <p class="pick__title">정보시스템 유지관리</p>
+          <p class="pick__meta">한국환경공단 · 용역</p>
+          <div class="pick__ox">
+            <span class="chip chip--mute">받고 싶음</span>
+            <span class="chip chip--mute">아니요</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       6. 짚어둘 것 — section-notes (512:2229)
+       ==================================================================== -->
+  <section class="notes">
+    <div class="section-head notes__head">
+      <span class="block-label">짚어둘 것</span>
+      <h2 class="section-head__title">미리 알아 두시면 좋습니다</h2>
+    </div>
+
+    <div class="notes__grid">
+      <article class="note">
+        <span class="note__index">01</span>
+        <div class="note__txt">
+          <h3 class="note__title">자동으로 채워진 정보</h3>
+          <div class="note__desc"><div><div>공공 데이터 특성상 실제 정보와 다를 수 있으니</div><div>확인 화면에서 내용이 맞는지 한 번 더 점검해 주세요.</div></div></div>
+        </div>
+      </article>
+      <article class="note">
+        <span class="note__index">02</span>
+        <div class="note__txt">
+          <h3 class="note__title">면허는 목록에서 고릅니다</h3>
+          <p class="note__desc">알림 오차 방지를 위해 직접 입력 대신<br>목록에서 선택해 주세요.</p>
+        </div>
+      </article>
+      <article class="note">
+        <span class="note__index">03</span>
+        <div class="note__txt">
+          <h3 class="note__title">조건은 계속 다듬어집니다</h3>
+          <p class="note__desc">조건 설정 후에도 계속해서 정밀하게 조정됩니다.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       7. FAQ — section-faq (512:2253)
+       ==================================================================== -->
+  <section class="faq">
+    <div class="section-head">
+      <span class="block-label">자주 묻는 질문</span>
+      <h2 class="section-head__title">사용하기 전에 자주 하는 질문</h2>
+    </div>
+
+    <div class="acc">
+      <details class="acc__item" open="">
+        <summary class="acc__q">얼마나 걸리나요?</summary>
+        <p class="acc__a">사업자번호를 넣고, 보여 드리는 공고에 받고 싶은지만 표시하시면 끝입니다. 자리에 앉으신 김에 마치실 수 있습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">우리 회사를 뭐라고 설명해야 하나요?</summary>
+        <p class="acc__a">따로 설명하지 않으셔도 됩니다. 사업자번호로 확인되지 않는 경우에만 짧게 적어 주시면 됩니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">사업부가 여럿인데 한 벌로 되나요?</summary>
+        <p class="acc__a">나누실 수 있습니다. 여러 벌로 두시면 사업부마다 다른 알림을 받습니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       8. Closing — section-closing (512:2280)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <h2 class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</h2>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:4326) · 01.Main / 02.활용 사례 와 동일
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div><!-- /page -->
+<script src="js/ds.js"></script>
+</body>
+</html>

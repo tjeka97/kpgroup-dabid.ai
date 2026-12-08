@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자주 묻는 질문 상세 | 다입찰</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/faq.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- 헤더 — design-system §8 마크업 그대로 -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html" aria-current="page">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- FAQ 상세 — 폭 --narrow-width(960). 내용은 js/detail.js 가 ?id= 로 채운다 -->
+    <section class="section--sm faq-detail">
+      <div class="faq-detail__inner">
+        <nav class="faq-detail__crumb" aria-label="현재 위치">
+          <ol class="crumb">
+            <li><a href="faq.html">자주 묻는 질문</a></li>
+            <li aria-current="page" class="faq-detail__crumb-cls">분류</li>
+          </ol>
+        </nav>
+
+        <article class="faq-detail__article" aria-labelledby="faq-detail-title">
+          <header class="faq-detail__head">
+            <span class="badge badge--brand faq-detail__cls">분류</span>
+            <h1 class="faq-detail__title" id="faq-detail-title">질문</h1>
+            <p class="t-meta faq-detail__meta">최종 수정 <time class="num"></time></p>
+          </header>
+          <div class="faq-detail__body"></div>
+        </article>
+
+        <!-- 같은 분류의 다른 질문 -->
+        <section class="faq-detail__related" aria-labelledby="related-title">
+          <h2 class="faq-detail__related-title" id="related-title">같은 분류의 다른 질문</h2>
+          <ul class="faq-detail__list"></ul>
+        </section>
+
+        <div class="faq-detail__back">
+          <a class="btn btn--ghost" href="faq.html">목록으로</a>
+        </div>
+
+        <aside class="card faq__ask">
+          <div>
+            <p class="card__title">궁금한 점이 있으신가요?</p>
+            <p class="card__desc">1:1 문의를 남겨주시면 담당자가 확인 후 답변드리겠습니다.</p>
+          </div>
+          <a class="btn btn--primary" href="/support">1:1 문의하기</a>
+        </aside>
+      </div>
+
+      <!-- 잘못된 id -->
+      <div class="faq-detail__missing" hidden>
+        <p class="t-title">찾는 질문이 없습니다.</p>
+        <p class="t-body">삭제되었거나 주소가 바뀌었을 수 있습니다.</p>
+        <a class="btn btn--primary" href="faq.html">자주 묻는 질문 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 — design-system §8 마크업 그대로 -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+<script src="js/ds.js"></script>
+<script src="js/faq-data.js"></script>
+<script src="js/faq-detail.js"></script>
+</body>
+</html>

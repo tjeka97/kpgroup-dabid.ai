@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>활용 사례 | 다입찰</title>
+<meta name="description" content="업종마다 공고를 보는 방식이 다릅니다. 네 가지 업종의 다입찰 사용 방식">
+<link rel="stylesheet" href="css/cases.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.gnb__dropdown{padding:6px}.gnb__ddrow{border-radius:4px}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+.ai-q{margin:0;font-size:15px;font-weight:600;color:#1e293b}
+.ai-input{position:relative;box-sizing:border-box;width:100%;min-height:120px;padding:16px 18px 12px;background:#fff;border:2px solid #2563eb;border-radius:14px;box-shadow:0 0 0 4px rgba(37,99,235,.12);display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.ai-input__text{margin:0;font-size:15px;line-height:1.6;color:#0f172a}
+.ai-caret{display:inline-block;width:2px;height:18px;margin-left:2px;vertical-align:-3px;background:#2563eb;animation:aiBlink 1s steps(1) infinite}
+@keyframes aiBlink{50%{opacity:0}}
+.ai-input__foot{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#64748b}
+.ai-input__count{color:#2563eb;font-weight:600;white-space:nowrap}
+.ai-badge{position:absolute;top:-12px;right:-10px;display:inline-flex;align-items:center;justify-content:center;height:26px;padding:0 10px;border-radius:999px;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;font-size:12px;font-weight:700;letter-spacing:.5px;box-shadow:0 4px 10px rgba(124,58,237,.35)}
+@media (prefers-reduced-motion:reduce){.ai-caret{animation:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (506:1640) · Menu=NoPricing
+       01.Main과 동일 마크업. 현재 페이지(활용 사례)만 aria-current 표시
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html" aria-current="page">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — section-hero (515:2577)
+       배경 글로우 3개는 absolute. 디자인 좌표 그대로 배치
+       ==================================================================== -->
+  <section class="hero">
+    <img class="hero__glow hero__glow--1" src="images/glow-01.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--2" src="images/glow-02.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--3" src="images/glow-03.svg" alt="" aria-hidden="true">
+
+    <div class="hero__inner">
+      <span class="block-label block-label--outline">활용 사례</span>
+      <h1 class="hero__headline">우리 회사에 맞는 방법 하나로 시작합니다</h1>
+      <p class="hero__subcopy" style="text-align: center">면허, 거래 기관, 받고 싶은 공고, 회사 설명. 네 가지 중 회사에 맞는 방법을 추천해 드리고,<br>실제 공고를 보며 조건을 만듭니다.</p>
+
+      <!-- notice (필수 고지 · 끌 수 없음) — 515:2606 -->
+      
+
+      <div class="hero__cta">
+        <a class="btn-primary" href="/signup">가입 시작 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. 온보딩 4단계 — 아코디언 없이 모두 펼친 카드
+       ==================================================================== -->
+  <div class="case-wrap">
+
+    <!-- step-01 면허 -->
+    <article class="case is-open" id="step-01">
+      <div class="case__card">
+        <div class="case__head">
+          <span class="case__head-copy">
+            <span class="block-label">방법 1 · 등록 면허로 시작</span>
+            <span class="case__title" style="font-weight: 600; font-size: 30px">보유 면허에서 받고 싶은 공고를 고릅니다</span>
+          </span>
+          
+        </div>
+        <div class="case__collapse">
+          <div class="case__collapse-inner">
+            <div class="case__body">
+              <div class="mock">
+                <p class="mock__label">면허 선택 화면 예시</p>
+                <div class="mock__chips">
+                  <span class="chip chip--brand">소프트웨어사업자 · 월 105건</span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">○○공단 콜센터 위탁운영 용역 · 월 48건</p>
+                  <span class="mock__bar"></span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">이전에 낙찰받은 공고 · 낙찰 2건</p>
+                  <span class="mock__bar"></span>
+                </div>
+              </div>
+              <div class="case__copy">
+                <div class="info-box">
+                  <p class="info-box__title">이렇게 진행합니다</p>
+                  <div class="info-box__text"><div><p data-pm-slice="0 0 []">사업자번호만 넣으면 회사가 보유한 면허에 맞는 공고부터 받아 봅니다.</p></div></div>
+                </div>
+                <div class="info-box">
+                  <p class="info-box__title">이 방식의 장점</p>
+                  <div class="info-box__text"><div><div data-pm-slice="0 0 []"><p data-pm-slice="0 0 []">따로 입력할 것이 거의 없어 가입 직후 바로 시작할 수 있습니다.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- step-02 거래 기관 -->
+    <article class="case is-open" id="step-02">
+      <div class="case__card">
+        <div class="case__head">
+          <span class="case__head-copy">
+            <span class="block-label">방법 2 · 거래 기관으로 시작</span>
+            <span class="case__title" style="font-size: 30px; font-weight: 600">거래해 온 기관이 낸 공고에서 고릅니다</span>
+          </span>
+          
+        </div>
+        <div class="case__collapse">
+          <div class="case__collapse-inner">
+            <div class="case__body">
+              <div class="mock">
+                <p class="mock__label">거래 기관 화면 예시</p>
+                <div class="mock__chips"><span class="chip chip--slate">OO대학교 · 낙찰 1건</span>
+                  <span class="chip chip--brand" style="background-color: #ffffff">+ 기관 추가</span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">문자메시지 발송 대행</p>
+                  <span class="mock__bar"></span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">학사행정 시스템 유지보수</p>
+                  <span class="mock__bar"></span>
+                </div>
+              </div>
+              <div class="case__copy">
+                <div class="info-box">
+                  <p class="info-box__title">이렇게 진행합니다</p>
+                  <p class="info-box__text">낙찰 이력에서 거래 기관을 낙찰 건수와 함께 보여줍니다. <br>그 기관이 최근에 낸 공고 중 할 수 있는 공고를 체크합니다.</p>
+                </div>
+                <div class="info-box">
+                  <p class="info-box__title">이 방식의 장점</p>
+                  <div class="info-box__text"><div><div data-pm-slice="0 0 []"><p data-pm-slice="0 0 []">자주 거래하는 기관을 고르면 <br>그 기관의 새 공고를 놓치지 않고 받습니다.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- step-03 받고 싶은 공고 -->
+    <article class="case is-open" id="step-03">
+      <div class="case__card">
+        <div class="case__head">
+          <span class="case__head-copy">
+            <span class="block-label">방법 3 · 받고 싶은 공고로 시작</span>
+            <span class="case__title" style="font-size: 30px; font-weight: 600">받고 싶은 실제 공고를 담습니다</span>
+          </span>
+          
+        </div>
+        <div class="case__collapse">
+          <div class="case__collapse-inner">
+            <div class="case__body">
+              <div class="mock">
+                <p class="mock__label">공고 담기 화면 예시</p>
+                <div class="mock__chips">
+                  <span class="chip chip--brand">담은 공고 2건</span>
+                  <span class="chip chip--slate">10건이면 더 정확해집니다</span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">○○청 정보시스템 구축 용역</p>
+                  <span class="mock__bar"></span>
+                </div>
+                <div class="mock__row">
+                  <p class="mock__row-title">○○공단 홈페이지 유지관리 용역</p>
+                  <span class="mock__bar"></span>
+                </div>
+              </div>
+              <div class="case__copy">
+                <div class="info-box">
+                  <p class="info-box__title">이렇게 진행합니다</p>
+                  <div class="info-box__text"><div><p data-pm-slice="0 0 []">관심 가는 공고 몇 건만 고르면 비슷한 공고를 골라 알려 드립니다.</p></div></div>
+                </div>
+                <div class="info-box">
+                  <p class="info-box__title">이 방식의 장점</p>
+                  <div class="info-box__text"><div><div data-pm-slice="0 0 []"><p data-pm-slice="0 0 []">어려운 용어를 몰라도 공고 제목만 보고 고를 수 있습니다.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- step-04 회사 설명 -->
+    <article class="case is-open" id="step-04">
+      <div class="case__card">
+        <div class="case__head"><span class="case__head-copy">
+            <span class="block-label">방법 4 · 회사 설명으로 시작</span>
+            <span class="case__title" style="font-size: 30px; font-weight: 600">회사 설명을 작성합니다</span>
+          </span>
+          
+        </div>
+        <div class="case__collapse">
+          <div class="case__collapse-inner">
+            <div class="case__body">
+              <div class="mock">
+                <p class="mock__label">회사 설명 화면 예시</p>
+                <p class="ai-q">주로 하시는 사업을 설명해 주세요</p>
+                <div class="ai-input">
+                  <span class="ai-badge">AI</span>
+                  <p class="ai-input__text">공공기관에 문자·알림톡을 발송하는 사업을 합니다. 대학교와 공단의 안내 문자를 대행<span class="ai-caret" aria-hidden="true"></span></p>
+                  <div class="ai-input__foot">
+                    <span>설립연도 · 직원 수는 쓰지 않습니다</span>
+                    <span class="ai-input__count">42자 / 20자 이상</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case__copy">
+                <div class="info-box">
+                  <p class="info-box__title">이렇게 진행합니다</p>
+                  <div class="info-box__text"><div data-pm-slice="0 0 []">주로 하시는 사업을 한 칸에 적어 주세요.<br><p data-pm-slice="0 0 []">AI가 맞는 공고를 실제 공고 제목과 월 건수로 보여 드립니다.</p></div></div>
+                </div>
+                <div class="info-box">
+                  <p class="info-box__title">이 방식의 장점</p>
+                  <div class="info-box__text"><div><div data-pm-slice="0 0 []"><p data-pm-slice="0 0 []">조달 용어를 몰라도 사업 설명만으로 시작할 수 있습니다.</p><p>AI가 실제로 올라온 공고 안에서만 골라 엉뚱한 알림이 적습니다.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div><!-- /case-wrap -->
+
+  <!-- ====================================================================
+       4. Closing — section-closing (515:2636)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <p class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</p>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:4327) · 01.Main과 동일
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div><!-- /page -->
+<script src="js/ds.js"></script>
+</body>
+</html>

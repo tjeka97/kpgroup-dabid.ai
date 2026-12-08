@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>다입찰 | 공공 입찰 알림</title>
+<meta name="description" content="사업자번호 하나로 시작할 수 있는 맞춤 입찰 알림 서비스">
+<link rel="stylesheet" href="css/service.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.live-sec .stats{width:100%;max-width:760px;margin:0 auto}
+.hero-bubble--1{width:182px}.hero-bubble--2{width:129px}.hero-bubble--3{width:98px}@media (max-width:1099px){.hero-bubble--1{width:129px}.hero-bubble--2{width:90px}.hero-bubble--3{width:76px}}@media (max-width:767px){.hero-bubble--1{width:98px}.hero-bubble--2{width:70px}.hero-bubble--3{width:59px}}
+.gnb__dropdown{padding:6px}.gnb__ddrow{border-radius:4px}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+@media (max-width:1099px){.hero .hero__phone{left:50%!important;right:auto!important;top:0!important;width:380px!important;transform:translateX(-50%)}.hero .hero-bubble--1{left:-10%!important;top:2%!important;width:129px!important}.hero .hero-bubble--2{left:-16%!important;top:42%!important;width:90px!important}.hero .hero-bubble--3{left:auto!important;right:-8%!important;top:22%!important;width:76px!important}}@media (max-width:767px){.hero .hero__phone{width:290px!important}.hero .hero-bubble--1{left:-6%!important;top:0!important;width:98px!important}.hero .hero-bubble--2{left:-10%!important;top:44%!important;width:70px!important}.hero .hero-bubble--3{right:-4%!important;top:20%!important;width:59px!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (485:6355) · Menu=NoPricing
+       요금 금액 미확정이라 요금 메뉴 비노출 (WIKI-BC-0005)
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html" aria-current="page">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — section-hero (405:7283)
+       ==================================================================== -->
+  <section class="hero">
+    <div class="hero__copy">
+      <span class="hero__eyebrow">공공조달 입찰 알림, 다입찰</span>
+      <h1 class="hero__headline">공공 입찰 알림<br>더 빠르고, 더 똑똑하게</h1>
+      <p class="hero__subcopy">사업자번호 하나로 시작할 수 있는 맞춤 입찰 알림 서비스</p>
+      <div class="hero__cta-row">
+        <a class="btn-primary" href="/signup">가입 시작 →</a>
+      </div>
+    </div>
+
+    <div class="hero__stage">
+    <img class="hero__phone" style="position: absolute; top: -270px; right: -60px; left: auto; width: 680px" src="images/hero-phone-kakao.webp?v=7" alt="다입찰 카카오 알림톡이 도착한 휴대폰 화면" width="768" height="1000">
+    <div class="hero__floats" aria-hidden="true">
+      <img class="hero-bubble hero-bubble--1" style="position: absolute; left: -4px; top: -110px; width: 182px" src="images/hero-bubble.png" alt="" width="500" height="500">
+      <img class="hero-bubble hero-bubble--2" style="position: absolute; left: -16%; top: 30%; width: 129px" src="images/hero-bubble.png" alt="" width="500" height="500">
+      <img class="hero-bubble hero-bubble--3" style="position: absolute; left: auto; right: 6%; top: 16%; width: 98px" src="images/hero-bubble.png" alt="" width="500" height="500">
+    </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       1-1. 실시간 입찰 지표 · 실시간 공고 피드 (디자인 시스템 §8·§9)
+       더미 데이터 — 출처 표기 없음
+       ==================================================================== -->
+  <section class="live-sec" aria-labelledby="live-title">
+    <div class="live-sec__head">
+      <span class="live" id="live-clock">실시간 · 11월 5일 17:32 기준</span>
+      <h2 class="section-title" id="live-title">지금 이 순간에도 공고가 올라옵니다.</h2>
+    </div>
+
+    <div class="stats" style="grid-template-columns: repeat(3, minmax(0, 1fr))">
+      <div class="stat"><p class="stat__key">오늘 신규공고</p><p class="stat__value"><span class="count" data-to="542">542</span><span class="stat__unit">건</span></p></div>
+      <div class="stat"><p class="stat__key">오늘 참가마감</p><p class="stat__value"><span class="count" data-to="532">532</span><span class="stat__unit">건</span></p></div>
+      <div class="stat"><p class="stat__key">오늘 개찰완료</p><p class="stat__value"><span class="count" data-to="573">573</span><span class="stat__unit">건</span></p></div>
+      
+    </div>
+
+
+    <div class="hero__mockups live-cards" aria-label="다입찰 알림 예시">
+      <div class="hero__track">
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 10:02</span>
+          </div>
+          <p class="talk__title">△△공단 통합홈페이지 개편 및 유지관리</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">△△공단</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">협상에 의한 계약 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-5</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">어제 16:31</span>
+          </div>
+          <p class="talk__title">□□군 업무시스템 클라우드 전환 사업</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">□□군청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-12</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 09:14</span>
+          </div>
+          <p class="talk__title">◇◇연구원 공공데이터 표준화 컨설팅</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">◇◇연구원</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-9</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 업무 구분 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 08:41</span>
+          </div>
+          <p class="talk__title">☆☆시 통합 민원관리 시스템 고도화 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">☆☆시청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-7</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">엔지니어링사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">어제 14:20</span>
+          </div>
+          <p class="talk__title">▽▽교육청 학교 무선망 통합 운영 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">▽▽교육청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">제한경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-3</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 11:15</span>
+          </div>
+          <p class="talk__title">◁◁구 공공청사 홈페이지 유지관리 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">◁◁구청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-11</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 지역 일치</span>
+            <span class="tag tag--indigo">정보통신업</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 10:02</span>
+          </div>
+          <p class="talk__title">△△공단 통합홈페이지 개편 및 유지관리</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">△△공단</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">협상에 의한 계약 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-5</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">어제 16:31</span>
+          </div>
+          <p class="talk__title">□□군 업무시스템 클라우드 전환 사업</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">□□군청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-12</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 09:14</span>
+          </div>
+          <p class="talk__title">◇◇연구원 공공데이터 표준화 컨설팅</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">◇◇연구원</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-9</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 업무 구분 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 08:41</span>
+          </div>
+          <p class="talk__title">☆☆시 통합 민원관리 시스템 고도화 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">☆☆시청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-7</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">엔지니어링사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">어제 14:20</span>
+          </div>
+          <p class="talk__title">▽▽교육청 학교 무선망 통합 운영 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">▽▽교육청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">제한경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-3</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 면허 일치</span>
+            <span class="tag tag--indigo">소프트웨어사업자</span>
+          </div>
+        </div>
+      </article>
+      <article class="browser-frame" aria-hidden="true">
+        <div class="browser-bar">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+          <img src="images/dot.svg" alt="" width="9" height="9">
+        </div>
+        <div class="talk">
+          <div class="talk__head">
+            <img class="talk__icon talk__icon--logo" src="icon/DABID_logo_Favicon_300px.png" alt="" width="22" height="22">
+            <span class="talk__app">다입찰</span>
+            <span class="spacer"></span>
+            <span class="talk__time">오늘 11:15</span>
+          </div>
+          <p class="talk__title">◁◁구 공공청사 홈페이지 유지관리 용역</p>
+          <div class="meta-rows">
+            <div class="meta-row">
+              <span class="meta-row__key">발주기관</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">◁◁구청</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">공고구분</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">일반경쟁 · 용역</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-row__key">입찰마감</span>
+              <span class="spacer"></span>
+              <span class="meta-row__value">D-11</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="match-tags">
+            <span class="tag tag--success">✓ 지역 일치</span>
+            <span class="tag tag--indigo">정보통신업</span>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+
+
+    <div class="feed-gate">
+      <p class="feed-gate__text">낙찰 사정률과 투찰금은 계산해 드리지 않습니다.</p>
+      <a class="btn-primary feed-gate__btn" href="/signup">가입하고 전체 보기 →</a>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. 문제 재연 — section-problem (405:7336)
+       ==================================================================== -->
+  <section class="problem">
+    <h2 class="section-title">놓친 공고는, 놓친 줄도 모릅니다.</h2>
+    <div class="problem__grid">
+      <article class="problem-card">
+        <span class="problem-card__index">01</span>
+        <p class="problem-card__title">매일 아침 같은 일</p>
+        <p class="problem-card__body">조달 사이트를 열고 검색어를 바꿔가며 목록을 내려봅니다. 지역을 다시 걸고, 업종을 다시 겁니다.</p>
+      </article>
+      <article class="problem-card">
+        <span class="problem-card__index">02</span>
+        <p class="problem-card__title">사람에게 묶여 있음</p>
+        <p class="problem-card__body">담당자가 자리를 비우면 그날은 아무도 보지 않습니다.<br>조건도 이력도 사람과 함께 사라집니다.</p>
+      </article>
+      <article class="problem-card">
+        <span class="problem-card__index">03</span>
+        <p class="problem-card__title">확인할 방법이 없음</p>
+        <p class="problem-card__body">안 온 공고는 목록에 남지 않으니,<br>무엇을 놓쳤는지조차 확인할 방법이 없습니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. 3단계 흐름 — section-flow (405:7358)
+       ==================================================================== -->
+  <section class="flow">
+    <h2 class="section-title">조건을 만들고, 받고, 팀이 함께 봅니다.</h2>
+
+    <div class="flow__steps">
+
+      <!-- STEP 1 -->
+      <article class="step step--01">
+        <div class="step__text">
+          <span class="step__number">STEP 1</span>
+          <p class="step__title">조건을 만든다</p>
+          <div class="step__body"><div>사업자번호 입력 시 소재지·보유 면허·업무 구분이 자동으로 채워집니다.</div><div>실제 공고를 보며 원하는 항목만 선택하면 맞춤 조건이 바로 완성됩니다.</div></div>
+          <p class="step__gain">공고 이름을 몰라도 조건이 완성됩니다</p>
+        </div>
+        <div class="step__visual">
+          <div class="panel">
+            <p class="panel__caption">사업자번호 입력</p>
+            <div class="field-row">
+              <span>123-45-67890</span>
+              <span class="spacer"></span>
+              <span class="field-row__ok">확인됨</span>
+            </div>
+            <div class="field-row">
+              <span>소재지</span>
+              <span class="spacer"></span>
+              <span>서울특별시 ○○구</span>
+            </div>
+            <div class="field-row">
+              <span>보유 면허</span>
+              <span class="spacer"></span>
+              <span>소프트웨어사업자 · 정보보호전문서비스</span>
+            </div>
+            <div class="field-row">
+              <span>업무 구분</span>
+              <span class="spacer"></span>
+              <span>용역</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- STEP 2 — 비주얼이 좌측 -->
+      <article class="step step--02">
+        <div class="step__visual">
+          <div class="panel panel--gap-10">
+            <p class="panel__caption">알림 도착 방식</p>
+            <div class="bubble">
+              <p class="bubble__when">바로 도착</p>
+              <p class="bubble__title">△△공단 통합홈페이지 개편 및 유지관리</p>
+            </div>
+            
+            <div class="bubble">
+              <p class="bubble__when">오전 10시부터 알림 받기</p>
+              <p class="bubble__title">◇◇연구원 공공데이터 표준화 컨설팅</p>
+            </div>
+          </div>
+        </div>
+        <div class="step__text">
+          <span class="step__number">STEP 2</span>
+          <p class="step__title">알림을 받는다</p>
+          <div class="step__body"><div>내가 원하는 시간에만 맞춤 알림을 받도록 수신 일정을 직접 지정합니다.</div><div>방해 금지 시간을 설정하여 불필요한 알림 없이 필요한 정보만 받아보세요.</div></div>
+          <p class="step__gain">앱을 새로 깔지 않습니다</p>
+        </div>
+      </article>
+
+      <!-- STEP 3 -->
+      <article class="step step--03">
+        <div class="step__text">
+          <span class="step__number">STEP 3</span>
+          <p class="step__title">팀이 함께 본다</p>
+          <div class="step__body"><div>담당자가 변경되어도 기존의 조건과 알림 이력을 재설정 없이 즉시 이어받을 수 있습니다.</div><div>뷰어 권한 사용자는 라이선스를 소모하지 않아 팀원 누구나 무료로 열람 가능합니다.</div></div>
+          <p class="step__gain">인수인계가 없어집니다</p>
+        </div>
+        <div class="step__visual">
+          <div class="panel">
+            <p class="panel__caption">조직 구성</p>
+            <div class="role-list">
+              <div class="role-row">
+                <span class="avatar">김</span>
+                <span class="role-row__name">김○○</span>
+                <span class="spacer"></span>
+                <span class="role-tag">마스터</span>
+              </div>
+              <div class="divider"></div>
+              <div class="role-row">
+                <span class="avatar">이</span>
+                <span class="role-row__name">이○○</span>
+                <span class="spacer"></span>
+                <span class="role-tag">멤버</span>
+              </div>
+              <div class="divider"></div>
+              <div class="role-row">
+                <span class="avatar">박</span>
+                <span class="role-row__name">박○○</span>
+                <span class="spacer"></span>
+                <span class="role-tag">멤버</span>
+              </div>
+              <div class="divider"></div>
+              <div class="role-row">
+                <span class="avatar">최</span>
+                <span class="role-row__name">최○○</span>
+                <span class="spacer"></span>
+                <span class="role-tag role-tag--free">뷰어 · 무료</span>
+              </div>
+            </div>
+            <p class="panel__note">초대 링크는 7일 뒤 만료되고 한 번만 쓸 수 있습니다</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. 제품 네 영역 — section-notes (515:3500)
+       ==================================================================== -->
+  <section class="product">
+    <div class="product__head">
+      <span class="block-label">네 영역</span>
+      <h2 class="section-title">다입찰은 네 영역으로 되어 있습니다.</h2>
+    </div>
+    <div class="product__grid">
+      <article class="product-card">
+        <div class="product-card__body">
+          <p class="product-card__title">시작하기</p>
+          <p class="product-card__desc">입력은 사업자번호 하나.<br>나머지는 알아서 채워집니다.</p>
+        </div>
+        <a class="product-card__link" href="start.html">자세히 보기 →</a>
+      </article>
+      <article class="product-card">
+        <div class="product-card__body">
+          <p class="product-card__title">알림 받기</p>
+          <p class="product-card__desc">참여할 수 있는 공고만. 애매한 건 모아서.</p>
+        </div>
+        <a class="product-card__link" href="alerts.html">자세히 보기 →</a>
+      </article>
+      <article class="product-card">
+        <div class="product-card__body">
+          <p class="product-card__title">조직</p>
+          <p class="product-card__desc">역할이 셋. 보기만 하는 사람은 무료입니다.</p>
+        </div>
+        <a class="product-card__link" href="org.html">자세히 보기 →</a>
+      </article>
+      <article class="product-card product-card--fixed">
+        <div class="product-card__body">
+          <div class="product-card__titlerow">
+            <p class="product-card__title">PMS</p>
+            <span class="badge-soon">준비중</span>
+          </div>
+          <p class="product-card__desc">알림 이외의 다양한 업무를<br>가능하게 합니다.</p>
+        </div>
+        <a class="product-card__link" href="#">자세히 보기 →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. 업종 나열 — section-sectors (416:7736)
+       ==================================================================== -->
+  <section class="sectors">
+    <img class="glow glow--indigo" src="images/glow-indigo.svg" alt="" width="957" height="631">
+    <img class="glow glow--purple" src="images/glow-purple.svg" alt="" width="675" height="571">
+    <img class="glow glow--brand" src="images/glow-brand.svg" alt="" width="667" height="564">
+
+    <div class="sectors__head">
+      <h2 class="section-title">업종마다 쓰는 방식이 다릅니다.</h2>
+    </div>
+    <div class="sectors__pills">
+      <span class="pill">연구 · 컨설팅 용역</span>
+      <span class="pill">시설관리 · 용역</span>
+      <span class="pill">물품 공급 · 유통</span>
+      <span class="pill">IT · 소프트웨어</span>
+    </div>
+    <a class="btn-white" href="cases.html">활용 사례 보기 →</a>
+  </section>
+
+  <!-- ====================================================================
+       6. 걱정 문답 — section-faq (515:3720)
+       디자인 그대로 전부 펼쳐진 정적 리스트
+       ==================================================================== -->
+  <section class="faq">
+    <div class="faq__head">
+      <span class="block-label">자주 묻는 질문</span>
+      <h2 class="section-title">사용하기 전에 자주 하는 질문</h2>
+    </div>
+    <div class="acc">
+      <details class="acc__item" open="">
+        <summary class="acc__q">알림이 시끄럽지 않을까요?</summary>
+        <p class="acc__a">조건을 저장하기 전에 예상 건수를 먼저 보여드립니다. 그 자리에서 조절할 수 있고, 받아본 뒤에도 알림마다 표시하면 그만큼 좁혀집니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">앱을 또 깔아야 하나요?</summary>
+        <p class="acc__a">아니요. 이미 켜져 있는 카카오톡으로 보냅니다. 앱을 만들지 않았습니다. 담당자가 바뀌면 번호만 바꾸면 됩니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">설정이 복잡하지 않을까요?</summary>
+        <p class="acc__a">준비할 것은 사업자번호 하나입니다. 공고 이름을 고르는 화면이 아니라, 실제 공고를 보며 받고 싶은지만 표시하는 화면입니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">직접 찾는 것과 무엇이 다른가요?</summary>
+        <p class="acc__a">검색어를 만들지 않으셔도 됩니다. 지역과 규모로 참여 가능한 것만 남깁니다. 그리고 보내지 않은 공고도 사유와 함께 볼 수 있습니다.<br>직접 찾을 때는 놓친 것이 목록에 남지 않습니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       7. 마무리 — section-closing (515:3766)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <p class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</p>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main><footer class="footer">
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:3830)
+       Archive=Off(뉴스레터 0건) · Commerce=Pending(통신판매업 신고 전)
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7200}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
+<script src="js/ds.js"></script>
+<script>
+/* 실시간 입찰 지표 카운팅 (count-up) — 화면에 들어오면 0부터 목표값까지 1.2초 (화면 중앙 부근에 들어왔을 때 한 번만) */
+(function(){
+  var els=document.querySelectorAll(".count[data-to]");if(!els.length)return;
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function fmt(v,dec){return v.toLocaleString("ko-KR",{minimumFractionDigits:dec,maximumFractionDigits:dec});}
+  function run(el){var to=parseFloat(el.dataset.to),dec=(el.dataset.to.split(".")[1]||"").length;if(reduce){el.textContent=fmt(to,dec);return;}
+    if(el._raf)cancelAnimationFrame(el._raf);var t0=null,d=1200;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/d,1),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;el.textContent=fmt(to*e,dec);if(p<1)el._raf=requestAnimationFrame(step);}
+    el.textContent=fmt(0,dec);requestAnimationFrame(step);}
+  if(!("IntersectionObserver" in window)){els.forEach(run);return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target);}});},{threshold:1,rootMargin:"0px 0px -25% 0px"});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
+<script>
+/* 실시간 기준 시각 — 현재 날짜·시간을 매초 갱신 */
+(function(){
+  var el=document.getElementById("live-clock");if(!el)return;
+  function p(n){return n<10?"0"+n:""+n;}
+  function tick(){var d=new Date();el.textContent="실시간 · "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds())+" 기준";}
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>

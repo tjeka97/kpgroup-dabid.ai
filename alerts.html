@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>알림 받기 | 다입찰</title>
+<meta name="description" content="급한 건 바로, 애매한 건 모아서. 참여할 수 있는 공고만 갑니다.">
+<link rel="stylesheet" href="css/alerts.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.gnb__dropdown{padding:6px}.gnb__ddrow{border-radius:4px}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+.kakao-mock.ring-mock{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:0 1 520px;width:520px;max-width:100%;height:100%;box-sizing:border-box;margin-left:auto;overflow:hidden;padding:24px 0 0}
+.tg-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;box-sizing:border-box;padding:0 20px;min-height:0;overflow:hidden}
+.tg-row span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tg-row{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:12px;padding:10px 14px;font-size:14px;font-weight:600;color:#1e293b}
+.tg{position:relative;flex:none;width:40px;height:24px;border-radius:999px;background:#cbd5e1}
+.tg__knob{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tg--on{background:#2563eb}.tg--on .tg__knob{transform:translateX(16px)}
+.tg--anim{animation:tgBg 3s ease-in-out infinite}.tg--anim .tg__knob{animation:tgKnob 3s ease-in-out infinite}
+@keyframes tgBg{0%,40%{background:#cbd5e1}50%,90%{background:#2563eb}100%{background:#cbd5e1}}
+@keyframes tgKnob{0%,40%{transform:translateX(0)}50%,90%{transform:translateX(16px)}100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.tg--anim,.tg--anim .tg__knob{animation:none}}
+.kp{box-sizing:border-box;width:420px;height:300px;background:#bfdcec;border:10px solid #2b3440;border-bottom:none;border-radius:44px 44px 0 0;padding:16px 18px 0;font-family:"Pretendard Variable",sans-serif;color:#191919}
+.kp__island{width:120px;height:30px;margin:0 auto 18px;border-radius:999px;background:#0b0b0b}
+.kp__msg{display:flex;gap:8px;align-items:flex-start}
+.kp__avatar{flex:none;width:36px;height:36px;border-radius:12px;overflow:hidden;background:#fff}.kp__avatar img{width:100%;height:100%;display:block}
+.kp__body{flex:1;min-width:0}
+.kp__sender{margin:0 0 6px;font-size:13px;color:#4b5563}
+.kp__card{background:#fff;border-radius:10px;overflow:visible;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.kp__band{position:relative;box-sizing:border-box;border-radius:10px 10px 0 0;background:#fae54d;padding:12px 14px;font-size:15px;font-weight:600}
+.kp__badge{position:absolute;right:-6px;top:-10px;width:40px;height:40px;border-radius:50%;background:#3c3c3c;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+.kp__content{padding:12px 14px 14px;font-size:13px;line-height:1.5}.kp__content p{margin:0 0 8px}
+.kp__btn{display:block;text-align:center;background:#f2f2f2;border-radius:6px;padding:9px 0;font-size:13px}
+.ring-phone{display:block}
+.nc-list{display:flex;flex-direction:column;gap:10px;width:100%;min-height:0;overflow:hidden}
+.nc{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border-default);border-radius:10px;padding:12px 12px 12px 14px}
+.nc__check{flex:none;width:16px;height:16px;margin-top:2px;border:1.5px solid #6b7280;border-radius:4px;box-sizing:border-box}
+.nc__body{flex:1;min-width:0}
+.nc__top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.nc__tag{font-size:11px;font-weight:600;color:#2563eb}.nc__count{font-size:12px;color:#4b5563}
+.nc__title{margin:0 0 3px;font-size:13px;font-weight:700;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nc__meta{margin:4px 0 0;font-size:11px;color:#6b7280}
+@keyframes ring{0%,62%,100%{transform:rotate(0)}66%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}74%{transform:rotate(-3deg)}78%{transform:rotate(3deg)}82%{transform:rotate(-1deg)}86%{transform:rotate(0)}}
+@media (prefers-reduced-motion:reduce){.ring-phone{animation:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (487:1556)
+       01.서비스 소개 / 02.활용 사례 / 03.제품개요와 동일 마크업.
+       현재 페이지는 제품개요 하위이므로 제품개요에 aria-current 유지
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html" aria-current="page">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:4330) · 01 / 02 / 03과 동일
+       ==================================================================== -->
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — section-hero (487:1557)
+       배경 글로우 3개는 absolute. 프레임(1440) 중앙 기준 좌표 보정
+       ==================================================================== -->
+  <section class="hero">
+    <img class="hero__glow hero__glow--1" src="images/glow-01-product.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--2" src="images/glow-02-product.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--3" src="images/glow-03-product.svg" alt="" aria-hidden="true">
+
+    <div class="hero__inner">
+      <!-- Frame 12 (512:2291) -->
+      <div class="hero__title-wrap">
+        <span class="block-label block-label--outline">알림 받기</span>
+        <h1 class="hero__headline">참여할 수 있는 공고만 골라서 보냅니다</h1>
+        <p class="hero__subcopy">참여할 수 있는 공고만 갑니다. 애매한 것은 버리지 않고 모아서 보냅니다.</p>
+        <div class="hero__cta">
+          <a class="btn-primary" href="/signup">가입 시작 →</a>
+        </div>
+      </div>
+
+      <!-- mock-window (515:4949) — 알림 도착 화면 예시 -->
+      <div class="mock-window">
+        <div class="mock-window__topbar" aria-hidden="true">
+          <img src="images/dot-red.svg" alt="" width="10" height="10">
+          <img src="images/dot-yellow.svg" alt="" width="10" height="10">
+          <img src="images/dot-green.svg" alt="" width="10" height="10">
+        </div>
+        <div class="mock-window__body">
+          <div class="mock-head">
+            <img class="mock-head__avatar" src="images/avatar.svg" alt="" width="28" height="28" aria-hidden="true">
+            <span class="mock-head__name">다입찰</span>
+            <span class="mock-head__time">방금</span>
+          </div>
+          <div class="mock-bubble">
+            <p class="mock-bubble__title">◇◇연구원 공공데이터 표준화 컨설팅</p>
+            <div class="chips">
+              <span class="chip chip--brand">지역 일치</span>
+              <span class="chip chip--green">면허 보유</span>
+              <span class="chip chip--white">참여 가능</span>
+            </div>
+          </div>
+          <p class="mock-window__caption">조건에 맞아 바로 보냈습니다</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. 무엇이 달라지나 — section-changes (487:1569)
+       벤토 그리드: 588×333 ×4 → 1200×360 wide ×1 → 588×366 ×2
+       ==================================================================== -->
+  <section class="changes">
+    <div class="section-head">
+      <span class="block-label">무엇이 달라지나</span>
+      <h2 class="section-head__title">알림을 켜둔 채로 둘 수 있습니다.</h2>
+    </div>
+
+    <div class="change-grid">
+
+      <!-- 참여할 수 있는 것만 옵니다 (501:1635) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title">참여할 수 있는 것만 옵니다</h3>
+          <p class="bento__desc">지역 · 면허 · 규모를 함께 봅니다. 본사뿐 아니라 지사 소재지도 봅니다.</p>
+        </div>
+        <div class="visual visual--slate" style="background-color: #EEF2FF">
+          <div class="chips">
+            <span class="chip chip--brand">서울 · 지사 포함</span>
+            <span class="chip chip--purple">소프트웨어사업자 면허</span>
+            <span class="chip chip--slate">추정가 5억 이하</span>
+          </div>
+          <div class="row">
+            <p class="row__label">○○시 차세대 행정정보시스템 구축</p>
+            <span class="chip chip--green">보냄</span>
+          </div>
+          <div class="row">
+            <p class="row__label">△△군 스마트 민원창구 운영 용역</p>
+            <span class="chip chip--green">보냄</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 시끄러운 건 모아서 옵니다 (501:1655) -->
+      
+
+      <!-- 안 온 것도 볼 수 있습니다 (501:7989) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title">안 온 것도 볼 수 있습니다</h3>
+          <p class="bento__desc">보내지 않은 공고를 사유와 함께 보여주고, 그 자리에서 조건을 풀 수 있습니다.</p>
+        </div>
+        <div class="visual visual--slate" style="background-color: #EEF2FF">
+          <div class="visual__head">
+            <p class="visual__head-label">차단된 공고</p>
+            <span class="chip chip--brand">조건 풀기 →</span>
+          </div>
+          <div class="row">
+            <p class="row__label">○○대학교 실험기자재 구매</p>
+            <span class="chip chip--red">지역 불일치</span>
+          </div>
+          <div class="row">
+            <p class="row__label">○○공단 전산장비 유지보수</p>
+            <span class="chip chip--red">면허 없음</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 알림 11종, 켜고 끄기 -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title">알림 11종, 필요한 것만 켭니다</h3>
+          <p class="bento__desc">받을 알림을 종류별로 ON/OFF 합니다. 끈 알림은 보내지 않습니다.</p>
+        </div>
+        <div class="visual visual--indigo visual--center">
+          <div class="visual__head visual__head--inset">
+            <p class="visual__head-label">알림 설정</p>
+            <span class="chip chip--white">사람마다 따로 설정합니다</span>
+          </div>
+          <div class="tg-list">
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">사전규격</span></span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">기초가격</span></span><span class="tg tg--anim" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">입찰공고</span></span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">예정가격</span></span><span class="tg" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">개찰결과</span></span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span><span style="color: rgb(17, 17, 17); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; white-space: normal">낙찰자공개</span></span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span>사전규격 공개</span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span>입찰 일정 변경</span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span>낙찰 결과</span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span>보류 공고</span><span class="tg" aria-hidden="true"><span class="tg__knob"></span></span></div>
+            <div class="tg-row"><span>담당자 메모</span><span class="tg tg--on" aria-hidden="true"><span class="tg__knob"></span></span></div>
+          </div>
+          <p class="visual__note">사람마다 따로 설정합니다.</p>
+        </div>
+      </article>
+
+      <!-- 앱을 만들지 않았습니다 (501:8034) — wide 1200×360 -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title">저장하기 전에 결과를 봅니다</h3>
+          <p class="bento__desc">조건을 저장하기 전에, 이 조건이면 얼마나 오는지 먼저 보여줍니다.</p>
+        </div>
+        <div class="visual visual--brand" style="background-color: #EEF2FF">
+          <div class="visual__head">
+            <p class="visual__head-label">예상 건수 미리보기</p>
+            
+          </div>
+          <!-- preview-bars (501:8119) — 높이 44 / 70 / 58 / 38 / 64 -->
+          <div class="nc-list" style="gap: 2px">
+            <div class="nc">
+              <span class="nc__check" aria-hidden="true"></span>
+              <div class="nc__body">
+                <div style="box-sizing: border-box; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px"><div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 0px; min-width: 0"><p class="nc__title">AI 모델 학습·운영용 고성능 데이터</p><p class="nc__meta">이전에 낙찰받은 공고 · 낙찰 6건</p></div><span style="flex: none; padding: 3px 10px; border-radius: 999px; background: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 600; white-space: nowrap">월 20건</span></div>
+                
+                
+                
+                
+              </div>
+            </div><div class="nc">
+              <span class="nc__check" aria-hidden="true"></span>
+              <div class="nc__body">
+                <div style="box-sizing: border-box; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px"><div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 0px; min-width: 0"><p class="nc__title">고성능 AI GPU 서버 구매</p><p class="nc__meta">이전에 낙찰받은 공고 · 낙찰 2건</p></div><span style="flex: none; padding: 3px 10px; border-radius: 999px; background: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 600; white-space: nowrap">월 11건</span></div>
+                
+                
+                
+                
+              </div>
+            </div>
+            
+          </div>
+          
+        </div>
+      </article><article class="bento bento--wide">
+        <div class="bento__copy">
+          <h3 class="bento__title bento__title--lg">카카오 알림톡으로 받습니다</h3>
+          <div class="bento__desc bento__desc--lg"><div>별도 앱 설치 없이 카카오 알림톡으로 편하게 받아볼 수 있습니다.</div><div>담당자가 변경되어도 수신 번호만 바꾸면 그대로 유지됩니다.</div></div>
+          <span class="chip chip--brand chip--lg">다입찰 알림 보관함에도 함께 쌓입니다</span>
+        </div>
+        <div class="kakao-mock ring-mock" style="background-color: #eef2ff">
+          <div class="ring-phone kp" role="img" aria-label="다입찰 카카오 알림톡이 도착한 휴대폰 화면" style="width: 350px; height: 250px; border-top-width: 5px; border-right-width: 5px; border-bottom-width: 0px; border-left-width: 5px">
+            <div class="kp__island" style="width: 46px; height: 12px; background-color: #2B3440"></div>
+            <div class="kp__msg">
+              <div class="kp__avatar"><img src="icon/DABID_logo_Favicon_300px.png" alt="" width="36" height="36"></div>
+              <div class="kp__body">
+                <p class="kp__sender">다입찰</p>
+                <div class="kp__card" style="width: 231px; height: 193px">
+                  <div class="kp__band" style="width: 231px; height: 39px">알림톡 도착<span class="kp__badge" style="width: 32px; height: 32px; top: -16px; right: -10px; font-size: 9px">kakao</span></div>
+                  <div class="kp__content" style="width: 231px; height: 171px">
+                    <p style="font-size: 12px">참여할 수 있는 공고가 도착했습니다.</p>
+                    <p style="font-size: 12px">■공고명: ○○시 차세대 행정정보시스템 구축<br>■마감: D-6 · 추정가 4.2억</p>
+                    <p style="font-size: 12px">다입찰에서 공고 상세를 확인해주세요.</p>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 저장하기 전에 결과를 봅니다 (501:8110) -->
+      
+
+      <!-- 언제 누구에게 갔는지 남습니다 (501:8128) -->
+      
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. 짚어둘 것 — section-notes (447:3800)
+       ==================================================================== -->
+  
+
+  <!-- ====================================================================
+       4. FAQ — section-faq (512:2011)
+       ==================================================================== -->
+  <section class="faq">
+    <div class="section-head">
+      <span class="block-label">자주 묻는 질문</span>
+      <h2 class="section-head__title">사용하기 전에 자주 하는 질문</h2>
+    </div>
+
+    <div class="acc">
+      <details class="acc__item" open="">
+        <summary class="acc__q">하루에 몇 통이나 오나요?</summary>
+        <p class="acc__a">조건에 따라 다릅니다. 저장하기 전에 예상 건수를 보고, 그 자리에서 조절합니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">카카오톡을 지우면 못 받나요?</summary>
+        <p class="acc__a">앱 안 알림센터에 전부 쌓입니다. 발송 여부와 관계없이 남습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">사업부마다 다른 알림을 받을 수 있나요?</summary>
+        <p class="acc__a">조건을 여러 벌로 나누면, 벌마다 받는 사람을 따로 지정합니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. Closing — section-closing (512:2079)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <p class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</p>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main><footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div><!-- /page -->
+<script src="js/ds.js"></script>
+</body>
+</html>

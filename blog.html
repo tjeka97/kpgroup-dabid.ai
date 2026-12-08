@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블로그 | 다입찰</title>
+<meta name="description" content="입찰 준비부터 제도 변화까지, 공고를 보는 데 도움이 되는 내용을 정리했습니다.">
+<link rel="icon" href="icon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — 다입찰 홈페이지(/product) 실측값. 현재 페이지(블로그)만 aria-current
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <img class="glow glow--1" src="images/glow-01.svg" alt="" aria-hidden="true">
+    <img class="glow glow--2" src="images/glow-02.svg" alt="" aria-hidden="true">
+    <img class="glow glow--3" src="images/glow-03.svg" alt="" aria-hidden="true">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <span class="block-label">BLOG</span>
+      <h1 class="hero__headline">다입찰 블로그에 오신것을 환영합니다</h1>
+      <p class="hero__subcopy">입찰 준비부터 제도 변화까지, 공고를 보는 데 도움이 되는 내용을 정리했습니다.</p>
+    </section>
+
+    <div class="wrap">
+      <!-- 2. 최신 글 3열 -->
+      <section class="latest" aria-labelledby="latest-title">
+        <h2 class="section-head" id="latest-title">최신 글</h2>
+        <div class="latest__grid">
+          <a class="latest-card" href="blog-detail.html">
+            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="latest-card__body">
+              <span class="cat-label">제도·개정</span>
+              <span class="latest-card__title">적격심사 기준이 바뀌면 중소기업 입찰에서 무엇을 다시 봐야 할까</span>
+              <time class="meta" datetime="2026-10-20">2026.10.20</time>
+            </span>
+          </a>
+          <a class="latest-card" href="blog-detail.html">
+            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="latest-card__body">
+              <span class="cat-label">입찰 가이드</span>
+              <span class="latest-card__title">기초금액과 예정가격, 투찰 전에 구분해야 할 두 숫자</span>
+              <time class="meta" datetime="2026-10-17">2026.10.17</time>
+            </span>
+          </a>
+          <a class="latest-card" href="blog-detail.html">
+            <span class="thumb">대표 이미지 1200×630</span>
+            <span class="latest-card__body">
+              <span class="cat-label">시장 데이터</span>
+              <span class="latest-card__title">3분기 용역 공고, 어떤 분야에서 늘고 줄었나</span>
+              <time class="meta" datetime="2026-10-14">2026.10.14</time>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. 전체 글 + 카테고리 -->
+      <div class="board">
+        <section class="list" aria-labelledby="list-title">
+          <div class="list__head">
+            <h2 class="section-head" id="list-title">전체 글 5건</h2>
+            <form class="search" role="search" action="/blog">
+              <label class="sr-only" for="q">블로그 글 검색</label>
+              <span class="ico ico--search search__icon" aria-hidden="true"></span>
+              <input id="q" type="search" name="q" placeholder="예: 적격심사, 사전규격…" autocomplete="off">
+            </form>
+          </div>
+
+          <ul class="rows">
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">적격심사 기준이 바뀌면 중소기업 입찰에서 무엇을 다시 봐야 할까</span><span class="row__summary">개정 기준은 시행일 이후 공고부터 적용됩니다. 평가 항목별로 달라지는 점과 이미 공고된 건의 처리를 정리했습니다.</span><time class="meta" datetime="2026-10-20">2026.10.20</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">기초금액과 예정가격, 투찰 전에 구분해야 할 두 숫자</span><span class="row__summary">두 금액은 정해지는 시점과 공개 여부가 다릅니다. 투찰률을 계산하기 전에 어느 쪽을 기준으로 삼아야 하는지 정리했습니다.</span><time class="meta" datetime="2026-10-17">2026.10.17</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">시장 데이터</span><span class="row__title">3분기 용역 공고, 어떤 분야에서 늘고 줄었나</span><span class="row__summary">공개된 입찰공고를 분야별로 모아 분기 흐름을 봤습니다. 특정 기관이나 업체가 아닌 시장 전체 집계입니다.</span><time class="meta" datetime="2026-10-14">2026.10.14</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">입찰 가이드</span><span class="row__title">나라장터 입찰 참가 등록, 처음이라면 이 순서로</span><span class="row__summary">인증서 준비부터 업종 등록, 입찰 참가 신청까지 처음 하는 담당자가 자주 막히는 지점을 순서대로 짚었습니다.</span><time class="meta" datetime="2026-10-09">2026.10.09</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+            <li><a class="row" href="blog-detail.html"><span class="row__text"><span class="cat-label">제도·개정</span><span class="row__title">공동수급 협정서, 개정 서식에서 달라진 칸</span><span class="row__summary">구성원별 분담 내용과 지분을 적는 방식이 바뀌었습니다. 새 서식으로 작성할 때 놓치기 쉬운 칸을 모았습니다.</span><time class="meta" datetime="2026-10-02">2026.10.02</time></span><span class="thumb thumb--sm">대표 이미지</span></a></li>
+          </ul>
+
+          <nav class="pager" aria-label="페이지">
+            <a class="pager__btn is-disabled" href="#" aria-label="이전 페이지" aria-disabled="true"><span class="ico ico--prev" aria-hidden="true"></span></a>
+            <a class="pager__btn" href="/blog?page=1" aria-current="page">1</a>
+            <a class="pager__btn is-disabled" href="#" aria-label="다음 페이지" aria-disabled="true"><span class="ico ico--next" aria-hidden="true"></span></a>
+          </nav>
+        </section>
+
+        <aside class="cats" aria-label="카테고리">
+          <button class="cat" type="button" aria-pressed="true"><span>전체</span><span class="cat__count">5</span></button>
+          <button class="cat" type="button" aria-pressed="false"><span>입찰 가이드</span><span class="cat__count">2</span></button>
+          <button class="cat" type="button" aria-pressed="false"><span>제도·개정</span><span class="cat__count">2</span></button>
+          <button class="cat" type="button" aria-pressed="false"><span>시장 데이터</span><span class="cat__count">1</span></button>
+        </aside>
+      </div>
+    </div>
+
+    <!-- 4. 뉴스레터 구독 -->
+    <section class="newsletter" aria-labelledby="nl-title">
+      <div class="newsletter__inner">
+        <h2 class="newsletter__title" id="nl-title">뉴스레터 구독 후 <br>새 글을 메일로 받아 보세요</h2>
+        <p class="newsletter__desc">블로그 새 글과 조달 실무 소식을 정보 뉴스레터로 보내 드립니다.</p>
+        <button class="nl-open" type="button" aria-haspopup="dialog" aria-controls="nl-modal">뉴스레터 구독</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Footer — 다입찰 홈페이지(/product) 실측값
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+
+<!-- 뉴스레터 구독 모달: ① 구독 신청 → ② 확인 대기 -->
+<div class="modal" id="nl-modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="nl-modal-title">
+    <button class="modal__x" type="button" aria-label="닫기" data-close><span class="ico ico--close" aria-hidden="true"></span></button>
+
+    <div class="modal__step" data-step="form">
+      <span class="modal__icon modal__icon--mail" aria-hidden="true"><span class="ico ico--mail"></span></span>
+      <h2 class="modal__title" id="nl-modal-title">뉴스레터 구독</h2>
+      <form class="nl-form" action="/newsletter/subscribe" method="post" novalidate>
+        <label class="nl-form__field">
+          <span class="nl-form__label">이메일</span>
+          <input class="nl-form__input" id="nl-email" type="email" name="email" placeholder="name@company.co.kr" autocomplete="email" required>
+        </label>
+        <label class="consent">
+          <input type="checkbox" name="consent_privacy" required>
+          <span class="consent__text"><span class="consent__req">(필수)</span> 개인정보 수집·이용 동의</span>
+          <a class="consent__link" href="/privacy/newsletter">전문 보기</a>
+        </label>
+        <input class="hp" type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="nl-form__actions"><button class="modal__close" type="submit">구독 신청</button></div>
+      </form>
+    </div>
+
+    <div class="modal__step" data-step="sent" hidden>
+      <span class="modal__icon modal__icon--done" aria-hidden="true"><span class="ico ico--check"></span></span>
+      <h2 class="modal__title modal__title--done" tabindex="-1">메일 발송 완료</h2>
+      <p class="modal__sent"><strong id="nl-sent-email">입력한 주소</strong>로 확인 메일을 보냈습니다.<br>메일의 구독 버튼 하나만 누르면 시작됩니다.</p>
+      <p class="modal__note">링크는 48시간 동안 유효합니다.<br>메일이 보이지 않으면 스팸함도 확인해 주세요.</p>
+      <button class="modal__close modal__close--done" type="button" data-close>확인</button>
+    </div>
+  </div>
+</div>
+<script src="js/pricing-base.js"></script>
+</body>
+</html>

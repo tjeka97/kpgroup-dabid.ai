@@ -1,0 +1,120 @@
+@charset "utf-8";
+/* ==========================================================================
+   다입찰 — 자주 묻는 질문 (/faq)
+   design-system/tokens.css → components.css 다음에 불러온다.
+   여기에는 디자인 시스템에 없는 FAQ 전용 배치만 둔다. 색·크기·간격은 모두 토큰.
+   사용 컴포넌트: .gnb .page-head .label .search .tabs/.tab .acc .card .btn .footer
+   ========================================================================== */
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- 1. 페이지 머리 · 검색 ---- */
+.page-head__title { text-wrap: balance; word-break: keep-all; }
+.faq-search { width: min(560px, 100%); margin: var(--space-8) auto 0; }
+.faq-search input::-webkit-search-cancel-button { display: none; }
+.faq-search__clear {
+  display: grid; place-items: center; width: 32px; height: 32px; margin-right: calc(-1 * var(--space-2));
+  border-radius: var(--radius-pill); color: var(--text-muted);
+}
+.faq-search__clear:hover { background: var(--bg-subtle); color: var(--text-heading); }
+.faq-search__clear[hidden] { display: none; }
+
+/* ---- 2. 목록 + 우측 분류 (폭 960) ---- */
+.faq__layout {
+  display: grid; grid-template-columns: minmax(0, 1fr) 200px; align-items: start; gap: var(--space-12);
+  max-width: var(--narrow-width); margin: 0 auto;
+}
+.faq__count {
+  padding-bottom: var(--space-4); border-bottom: 2px solid var(--line-strong);
+  font-size: var(--fs-title); font-weight: 700; letter-spacing: -0.45px;
+}
+.faq__count { font-variant-numeric: tabular-nums; }
+.faq .acc { border-top: 0; }
+.acc__q:hover { color: var(--brand-500); }
+.acc__cls { flex: none; font-size: var(--fs-xs); font-weight: 600; color: var(--text-body); }
+.acc__text { min-width: 0; }
+.acc__a p + p, .acc__a p + ul, .acc__a ul + p { margin-top: var(--space-2); }
+.acc__a ul { list-style: disc; padding-left: var(--space-5); }
+.acc__a a { color: var(--brand-500); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.acc__a a:hover { color: var(--brand-700); }
+.faq mark { background: var(--warning-bg); color: inherit; border-radius: 2px; }
+.faq__empty {
+  padding: var(--space-16) 0; border-bottom: 1px solid var(--line); text-align: center;
+  font-size: var(--fs-body); line-height: var(--lh-read); color: var(--text-body);
+}
+.faq__empty strong { color: var(--text-heading); }
+
+/* ---- 3. 문의 유도 ---- */
+.faq__ask {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-6);
+  max-width: var(--narrow-width); margin: var(--space-12) auto 0;
+}
+.faq__ask .btn { flex: none; }
+
+/* ---- 반응형 (구간: tokens.css 와 같음) ---- */
+@media (max-width: 859px) {
+  /* 분류를 목록 위 가로 탭으로 */
+  .faq__layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+  .faq__side { order: -1; min-width: 0; }
+}
+@media (max-width: 767px) {
+  .faq-search { margin-top: var(--space-6); }
+  .acc__q { flex-wrap: wrap; }
+  .acc__cls { order: -1; width: 100%; padding-left: 40px; margin-bottom: calc(-1 * var(--space-2)); }
+  .faq__ask { flex-direction: column; align-items: stretch; margin-top: var(--space-10); }
+  .faq__ask .btn { width: 100%; }
+}
+
+/* ==========================================================================
+   FAQ 목록 — 답변 끝 「자세히 보기 →」
+   ========================================================================== */
+.acc__a .acc__more {
+  display: inline-flex; margin-top: var(--space-4); font-size: var(--fs-sm); font-weight: 600;
+  color: var(--brand-500); text-decoration: none;
+}
+.acc__a .acc__more:hover { color: var(--brand-700); text-decoration: underline; }
+
+/* ==========================================================================
+   FAQ 상세 (detail.html) — 폭 960
+   ========================================================================== */
+.faq-detail__inner,
+.faq-detail__missing { max-width: var(--narrow-width); margin: 0 auto; }
+
+.faq-detail__article { margin-top: var(--space-6); border-top: 2px solid var(--line-strong); }
+.faq-detail__head { display: grid; justify-items: start; gap: var(--space-3); padding: var(--space-10) 0 var(--space-8); border-bottom: 1px solid var(--line); }
+.faq-detail__title { font-size: var(--fs-h3); font-weight: 700; line-height: var(--lh); letter-spacing: -0.6px; word-break: keep-all; text-wrap: balance; }
+.faq-detail__title::before { content: "Q. "; color: var(--brand-500); }
+.faq-detail__body { padding: var(--space-10) 0; font-size: var(--fs-lead); line-height: var(--lh-read); color: var(--text-body-strong); }
+.faq-detail__body p + p, .faq-detail__body p + ul, .faq-detail__body ul + p { margin-top: var(--space-4); }
+.faq-detail__body ul { display: grid; gap: var(--space-2); list-style: disc; padding-left: var(--space-6); }
+.faq-detail__body a { color: var(--brand-500); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.faq-detail__body a:hover { color: var(--brand-700); }
+
+  display: grid; gap: var(--space-1); padding: var(--space-5) var(--space-6); border: 1px solid var(--line);
+  border-radius: var(--radius-lg); background: var(--surface); transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.faq-detail__related { margin-top: var(--space-12); }
+.faq-detail__related-title { padding-bottom: var(--space-4); border-bottom: 2px solid var(--line-strong); font-size: var(--fs-title); font-weight: 700; letter-spacing: -0.45px; }
+.faq-detail__list li { border-bottom: 1px solid var(--line); }
+.faq-detail__list a { display: flex; align-items: center; gap: var(--space-3); padding: 18px 4px; font-size: var(--fs-body); font-weight: 600; color: var(--text-value); }
+.faq-detail__list a::before { content: "Q"; flex: none; width: 24px; height: 24px; border-radius: var(--radius-sm); display: grid; place-items: center; background: var(--brand-50); color: var(--brand-500); font-size: var(--fs-2xs); font-weight: 700; }
+.faq-detail__list a:hover { color: var(--brand-500); }
+.faq-detail__back { display: flex; justify-content: center; margin-top: var(--space-10); }
+.faq-detail .faq__ask { margin-top: var(--space-12); }
+
+.faq-detail__missing { display: grid; justify-items: center; gap: var(--space-3); padding: var(--space-16) 0; text-align: center; }
+.faq-detail__missing[hidden] { display: none; }
+.faq-detail__missing .btn { margin-top: var(--space-3); }
+
+@media (max-width: 767px) {
+  .faq-detail__head { padding: var(--space-8) 0 var(--space-6); }
+  .faq-detail__body { padding: var(--space-8) 0; }
+  .faq-detail__back .btn { width: 100%; }
+}
+
+/* ==========================================================================
+   FAQ 목록 — 페이지 번호 (design-system .pager, 한 페이지 10개)
+   ========================================================================== */
+.faq__pager[hidden] { display: none; }
+/* 모양·상태(hover·현재·.is-disabled)는 모두 design-system .pager 그대로 */

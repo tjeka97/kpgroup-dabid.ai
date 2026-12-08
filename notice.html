@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>공지사항 | 다입찰</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/notice.css">
+<link rel="stylesheet" href="css/shell.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — 블로그와 동일 (다입찰 홈페이지 /product 실측값). 공지사항은 상단 메뉴에 없다
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <img class="glow glow--1" src="images/glow-01.svg" alt="" aria-hidden="true">
+    <img class="glow glow--2" src="images/glow-02.svg" alt="" aria-hidden="true">
+    <img class="glow glow--3" src="images/glow-03.svg" alt="" aria-hidden="true">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <span class="block-label">NOTICE</span>
+      <h1 class="hero__headline">공지사항</h1>
+    </section>
+
+    <div class="wrap">
+      <!-- 2. 분류 탭 — 「전체」 + 게시글이 있는 분류만 -->
+      <div class="tabs" role="group" aria-label="분류">
+        <button class="tab" type="button" aria-pressed="true">전체</button>
+        <button class="tab" type="button" aria-pressed="false">점검·장애</button>
+        <button class="tab" type="button" aria-pressed="false">업데이트</button>
+        <button class="tab" type="button" aria-pressed="false">약관·정책</button>
+        <button class="tab" type="button" aria-pressed="false">안내</button>
+      </div>
+
+      <!-- 3. 목록 -->
+      <section class="list" aria-labelledby="list-title">
+        <h2 class="section-head" id="list-title">전체 13건</h2>
+
+        <div class="list__cols" aria-hidden="true">
+          <span>분류</span>
+          <span>제목</span>
+          <span>게시일</span>
+        </div>
+
+        <ul class="rows">
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">점검·장애</span><span class="row__title">11월 2일(일) 새벽 서비스 정기 점검 안내</span><time class="row__date" datetime="2026-10-29">2026.10.29</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">업데이트</span><span class="row__title">알림 프로필에 제외 키워드를 10개까지 넣을 수 있습니다</span><time class="row__date" datetime="2026-10-27">2026.10.27</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">약관·정책</span><span class="row__title">다입찰 이용약관 개정 안내 (2026년 12월 1일 시행)</span><time class="row__date" datetime="2026-10-24">2026.10.24</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">점검·장애</span><span class="row__title">[복구] 10월 21일 오전 알림 발송 지연 복구 안내</span><time class="row__date" datetime="2026-10-21">2026.10.21</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">점검·장애</span><span class="row__title">10월 21일 오전 알림 발송 지연 안내</span><time class="row__date" datetime="2026-10-21">2026.10.21</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">안내</span><span class="row__title">추석 연휴 고객 문의 응답 일정 안내</span><time class="row__date" datetime="2026-10-01">2026.10.01</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">업데이트</span><span class="row__title">캘린더에서 개찰일과 마감일을 함께 볼 수 있습니다</span><time class="row__date" datetime="2026-09-25">2026.09.25</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">약관·정책</span><span class="row__title">개인정보 처리방침 일부 변경 안내</span><time class="row__date" datetime="2026-09-18">2026.09.18</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">업데이트</span><span class="row__title">관심 공고를 팀원과 함께 관리할 수 있습니다</span><time class="row__date" datetime="2026-09-10">2026.09.10</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">점검·장애</span><span class="row__title">9월 7일(일) 새벽 서비스 정기 점검 안내</span><time class="row__date" datetime="2026-09-03">2026.09.03</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">안내</span><span class="row__title">수신번호 등록 시 본인 인증 절차가 추가됩니다</span><time class="row__date" datetime="2026-08-27">2026.08.27</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">업데이트</span><span class="row__title">알림톡 수신 시간대를 직접 정할 수 있습니다</span><time class="row__date" datetime="2026-08-20">2026.08.20</time></a></li>
+          <li><a class="row" href="notice-detail.html"><span class="row__cls">안내</span><span class="row__title">다입찰 정식 서비스를 시작합니다</span><time class="row__date" datetime="2026-08-04">2026.08.04</time></a></li>
+        </ul>
+        <p class="list__empty" hidden>이 분류에는 아직 공지가 없습니다.</p>
+
+        <!-- 4. 페이지네이션 — 블로그와 동일, 한 페이지 10개 -->
+        <nav class="pager" aria-label="페이지">
+          <a class="pager__btn is-disabled" href="#" aria-label="이전 페이지" aria-disabled="true"><span class="ico ico--prev" aria-hidden="true"></span></a>
+          <a class="pager__btn" href="/notice?page=1" aria-current="page">1</a>
+          <a class="pager__btn" href="/notice?page=2">2</a>
+          <a class="pager__btn" href="/notice?page=2" aria-label="다음 페이지"><span class="ico ico--next" aria-hidden="true"></span></a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <!-- ====================================================================
+       Footer — 블로그와 동일 + 「공지사항」 (게시 공지 0건이면 감춘다)
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#" onclick="alert('PMS 준비중입니다'); return false;">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html" aria-current="page">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+<script src="js/notice.js"></script>
+</body>
+</html>

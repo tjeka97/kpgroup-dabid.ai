@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>견적서 — 다입찰</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#e9e9ec;font-family:'Pretendard Variable',Pretendard,'Malgun Gothic',sans-serif;color:#17171a;font-size:11.5px}
+.pg{width:210mm;height:297mm;margin:0 auto;background:#fff;padding:16mm 15mm 14mm;display:flex;flex-direction:column}
+@media print{body{background:#fff}.pg{margin:0}}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #17171a;padding-bottom:10px;margin-bottom:14px}
+.top img{height:22px}
+h1{margin:0;font-size:28px;font-weight:700;letter-spacing:.6em;margin-right:-.6em}
+.top .no{font-size:11px;color:#475569;text-align:right;line-height:1.6}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #c9c9cf;padding:6px 8px;height:27px;vertical-align:middle}
+th{background:#f3f3f5;font-weight:600;white-space:nowrap}
+.hd{display:grid;grid-template-columns:1fr 1.15fr;gap:10px}
+.hd th{width:70px;text-align:center}
+.side{width:24px !important;text-align:center;line-height:1.5;padding:0}
+.r{text-align:right}.c{text-align:center}.m{color:#64748b}
+.sum{margin:14px 0;display:grid;grid-template-columns:120px 1fr auto;border:1.5px solid #17171a}
+.sum div{padding:12px 14px;display:flex;align-items:center}
+.sum .l{background:#f3f3f5;flex-direction:column;justify-content:center;font-weight:700;font-size:13px;border-right:1px solid #c9c9cf}
+.sum .l small{font-weight:500;font-size:12px;color:#475569}
+.sum .k{font-size:14px;font-weight:600}
+.sum .w{font-size:18px;font-weight:700;color:#1d4ed8}
+.it th{font-size:11px}
+.it td{height:30px}
+.tot th{text-align:center}
+.tot td{text-align:right;font-weight:600}
+.tot .neg{color:#d92d20}
+.tot .grand th,.tot .grand td{background:#17171a;color:#fff;border-color:#17171a;font-size:13px}
+.note{margin-top:14px;display:grid;grid-template-columns:24px 1fr;border:1px solid #c9c9cf}
+.note .t{background:#f3f3f5;font-weight:600;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;letter-spacing:.3em;border-right:1px solid #c9c9cf}
+.note ul{margin:0;padding:10px 10px 10px 26px;line-height:1.75;color:#33333a}
+.sign{margin-top:auto;padding-top:18px;text-align:center;font-size:13px}
+.sign b{margin:0 8px 0 16px}
+.sign .ln{display:inline-block;width:150px;border-bottom:1px solid #17171a;margin-right:6px;transform:translateY(2px)}
+.foot{margin-top:auto;font-size:11px;color:#64748b;text-align:center}
+</style></head><body><div class="pg">
+<div class="top"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰"><h1>견적서</h1><div class="no">견적번호 <span data-f="no"></span><br>발행일 <span data-f="dk"></span></div></div>
+
+<div class="hd">
+<table>
+<tr><th>견적일자</th><td data-f="dk"></td></tr>
+<tr><th>수 신</th><td><span class="m">&nbsp;</span><span style="float:right">귀중</span></td></tr>
+<tr><th>담당자</th><td></td></tr>
+<tr><th>연락처</th><td></td></tr>
+<tr><th>유효기간</th><td>발행일로부터 30일</td></tr>
+<tr><td colspan="2" class="c" style="color:#475569">아래와 같이 견적합니다.</td></tr>
+</table>
+<table>
+<tr><th class="side" rowspan="6">공<br>급<br>자</th><th>등록번호</th><td colspan="3">331-81-02731</td></tr>
+<tr><th>상 호</th><td>(주)하라</td><th style="width:52px">대표자</th><td>김길수 <span style="float:right" class="m">(인)</span></td></tr>
+<tr><th>주 소</th><td colspan="3" style="font-size:12px;line-height:1.4">서울특별시 영등포구 당산로41길 11, 414호<br>(당산동4가, 당산 SK V1 center)</td></tr>
+<tr><th>업 태</th><td></td><th>종 목</th><td></td></tr>
+<tr><th>담당자</th><td colspan="3"></td></tr>
+<tr><th>연락처</th><td colspan="3"></td></tr>
+</table>
+</div>
+
+<div class="sum"><div class="l">합계금액<small>(VAT 포함)</small></div><div class="k">일금 <span data-f="kor"></span>원정</div><div class="w">₩ <span data-f="total"></span></div></div>
+
+<table class="it">
+<colgroup><col style="width:32px"><col><col style="width:150px"><col style="width:40px"><col style="width:40px"><col style="width:84px"><col style="width:90px"><col style="width:76px"></colgroup>
+<tr><th>No</th><th>품 목</th><th>규격 / 내용</th><th>수량</th><th>단위</th><th>단가</th><th>공급가액</th><th>비고</th></tr>
+<tbody id="rows"></tbody>
+</table>
+<table class="tot" style="margin-top:-1px">
+<colgroup><col><col style="width:166px"></colgroup>
+<tr><th>정가 합계</th><td data-f="list"></td></tr>
+<tr id="discRow"><th>할 인 (2개월)</th><td class="neg" data-f="disc"></td></tr>
+<tr><th>공급가액 합계</th><td data-f="supply"></td></tr>
+<tr><th>부가세 (10%)</th><td data-f="vat"></td></tr>
+<tr class="grand"><th>총 합 계</th><td data-f="total"></td></tr>
+</table>
+
+<div class="note"><div class="t">특이사항</div><ul>
+<li>요금 안내 페이지 기준 <span data-f="name"></span> <span data-f="cyc"></span> 견적입니다. (월 <span data-f="m"></span>원, VAT 별도)</li>
+<li id="discNote">연간 결제는 12개월 이용료에서 2개월분을 할인한 금액입니다.</li>
+<li>부가상품(추가 사용자, 알림 건수 등)은 별도이며, 추가 시 이용 기간에 맞춰 일할 계산됩니다.</li>
+<li>세금계산서는 결제 완료 후 발행됩니다.</li>
+</ul></div>
+
+<div class="foot">다입찰 · 공공입찰 정보 서비스</div>
+</div>
+<script src="js/quote-print.js"></script>
+</body></html>

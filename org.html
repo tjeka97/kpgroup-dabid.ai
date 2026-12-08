@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>조직 | 다입찰</title>
+<meta name="description" content="조직을 만들면 조건과 알림이 사람이 아니라 회사에 남습니다.">
+<link rel="stylesheet" href="css/org.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.gnb__dropdown{padding:6px}.gnb__ddrow{border-radius:4px}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (485:6487)
+       01~05와 동일 마크업. 조직은 제품개요 하위이므로 제품개요에 aria-current
+       ==================================================================== -->
+ <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html" aria-current="page">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — hero (447:3556)
+       배경 글로우 3개는 absolute. 프레임(1440) 중앙 기준 좌표 보정
+       ==================================================================== -->
+  <section class="hero">
+    <img class="hero__glow hero__glow--1" src="images/glow-01-org.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--2" src="images/glow-02.svg" alt="" aria-hidden="true">
+    <img class="hero__glow hero__glow--3" src="images/glow-03.svg" alt="" aria-hidden="true">
+
+    <div class="hero__inner">
+      <!-- hero-copy (447:3557) -->
+      <div class="hero__copy">
+        <!-- block-label (512:1799) — 두 칸짜리 변형 -->
+        <span class="block-label block-label--outline block-label--split" style="font-weight: 600"><b style="font-weight: 600">조직</b>
+        </span>
+        <h1 class="hero__headline">혼자 보던 공고를 팀이 함께 봅니다</h1>
+        <p class="hero__subcopy">조직을 만들면 조건과 알림이 사람이 아니라 회사에 남습니다.<br></p>
+        <div class="hero__cta">
+          <!-- 447:3566 '역할 먼저 보기'는 피그마에서 hidden 처리되어 제외 -->
+          <a class="btn-primary" href="/org/new">조직 만들기</a>
+        </div>
+      </div>
+
+      <!-- mock-window (447:3569) — 구성원 + 조직 알림 화면 예시 -->
+      <div class="mock-window">
+        <div class="mock-window__topbar" aria-hidden="true">
+          <img src="images/dot-red.svg" alt="" width="10" height="10">
+          <img src="images/dot-yellow.svg" alt="" width="10" height="10">
+          <img src="images/dot-green.svg" alt="" width="10" height="10">
+        </div>
+        <div class="mock-window__body">
+
+          <!-- members (447:3576) -->
+          <div class="members">
+            <p class="mock-col__title">구성원</p>
+            <div class="member member--active">
+              <img class="member__avatar" src="images/avatar.svg" alt="" width="28" height="28" aria-hidden="true">
+              <span class="member__name">김OO</span>
+              <span class="member__fill" aria-hidden="true"></span>
+              <span class="role-tag role-tag--brand">마스터</span>
+            </div>
+            <div class="member">
+              <img class="member__avatar" src="images/avatar-org.svg" alt="" width="28" height="28" aria-hidden="true">
+              <span class="member__name">이OO</span>
+              <span class="member__fill" aria-hidden="true"></span>
+              <span class="role-tag">멤버</span>
+            </div>
+            <div class="member">
+              <img class="member__avatar" src="images/avatar-org.svg" alt="" width="28" height="28" aria-hidden="true">
+              <span class="member__name">박OO</span>
+              <span class="member__fill" aria-hidden="true"></span>
+              <span class="role-tag">멤버</span>
+            </div>
+            <div class="member">
+              <img class="member__avatar" src="images/avatar-org.svg" alt="" width="28" height="28" aria-hidden="true">
+              <span class="member__name">최OO</span>
+              <span class="member__fill" aria-hidden="true"></span>
+              <span class="role-tag">뷰어 · 무료</span>
+            </div>
+          </div>
+
+          <!-- feed (447:3602) -->
+          <div class="feed">
+            <p class="mock-col__title">조직이 받은 알림</p>
+            <div class="feed-card">
+              <p class="feed-card__head">
+                <img src="images/dot-feed.svg" alt="" width="6" height="6" aria-hidden="true">
+                조건에 맞는 공고가 도착했습니다
+              </p>
+              <p class="feed-card__desc">조직 전체가 같은 알림을 봅니다</p>
+            </div>
+            <div class="feed-card">
+              <p class="feed-card__head">
+                <img src="images/dot-feed.svg" alt="" width="6" height="6" aria-hidden="true">
+                초대를 보냈습니다
+              </p>
+              <p class="feed-card__desc">7일 뒤 만료 · 한 번만 사용</p>
+            </div>
+            <div class="feed-card">
+              <p class="feed-card__head">
+                <img src="images/dot-feed.svg" alt="" width="6" height="6" aria-hidden="true">
+                역할이 바뀌었습니다
+              </p>
+              <p class="feed-card__desc">조직 변경 이력에 남습니다</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. 무엇이 달라지나 — section-benefits (447:3620)
+       벤토: 740 + 410 / 카드 3 / wide 1
+       ==================================================================== -->
+  <section class="benefits">
+    <div class="section-head">
+      <span class="block-label">무엇이 달라지나</span>
+      <h2 class="section-head__title">회사 단위로 쓰면 이렇게 달라집니다.</h2>
+    </div>
+
+    <div class="bento">
+
+      <div class="bento__row">
+        <!-- b-01 (447:3627) -->
+        <article class="bento-card bento-card--wide">
+          <div class="cap">
+            <h3 class="cap__title cap__title--24" style="font-size: 20px; font-weight: 600">조건이 회사에 남습니다</h3>
+            <p class="mw-560 cap__desc" style="color: #64748B; font-size: 14px">담당자가 바뀌어도 만들어 둔 조건과 알림은 회사에 그대로 남습니다.</p>
+          </div>
+          <div class="visual visual--soft visual--compare">
+            <div class="panel">
+              <p class="panel__title">개인 계정에 있을 때</p>
+              <p class="panel__line"><span class="bar" aria-hidden="true"></span>담당자 A만 보유</p>
+              <p class="panel__line"><span class="bar" aria-hidden="true"></span>퇴사하면 사라짐</p>
+              <p class="panel__line"><span class="bar" aria-hidden="true"></span>다시 만들어야 함</p>
+            </div>
+            <div class="panel panel--accent">
+              <p class="panel__title">조직에 있을 때</p>
+              <p class="panel__line"><span class="bar bar--brand" aria-hidden="true"></span>회사 자산으로 보관</p>
+              <p class="panel__line"><span class="bar bar--brand" aria-hidden="true"></span>담당자 교체와 무관</p>
+              <p class="panel__line"><span class="bar bar--brand" aria-hidden="true"></span>그대로 이어 받기</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- b-02 (447:3654) -->
+        <article class="bento-card bento-card--narrow">
+          <div class="cap">
+            <h3 class="cap__title cap__title--22" style="font-size: 20px; font-weight: 600">같은 알림을 함께 봅니다</h3>
+            <p class="mw-340 cap__desc" style="color: #64748B; font-size: 14px">조직이 받은 알림은 구성원 모두에게 같은 내용으로 갑니다.</p>
+          </div>
+          <div class="visual visual--brand visual--rows">
+            <div class="brand-row">
+              <img src="images/avatar-on-blue.svg" alt="" width="16" height="16" aria-hidden="true">
+              <b>김OO</b><span class="brand-row__fill" aria-hidden="true"></span><span>받음</span>
+            </div>
+            <div class="brand-row">
+              <img src="images/avatar-on-blue.svg" alt="" width="16" height="16" aria-hidden="true">
+              <b>이OO</b><span class="brand-row__fill" aria-hidden="true"></span><span>받음</span>
+            </div>
+            <div class="brand-row">
+              <img src="images/avatar-on-blue.svg" alt="" width="16" height="16" aria-hidden="true">
+              <b>박OO</b><span class="brand-row__fill" aria-hidden="true"></span><span>받음</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="bento__row">
+        <!-- b-03 (447:3675) -->
+        <article class="bento-card bento-card--sm">
+          <div class="cap cap--bottom">
+            <h3 class="cap__title cap__title--20" style="font-size: 20px; font-weight: 600">역할을 나눠 줍니다</h3><p class="mw-300 cap__desc cap__desc--14" style="color: #64748B; font-size: 14px">관리·작성·열람을 나눠서 필요한 만큼만 권한을 줍니다.</p>
+            
+          </div><div class="visual visual--soft visual--roles">
+            <div class="role-line role-line--active">
+              <b>마스터</b><span>조직 전체를 관리</span>
+            </div>
+            <div class="role-line">
+              <b>멤버</b><span>조건을 만들고 받음</span>
+            </div>
+            <div class="role-line">
+              <b>뷰어</b><span>보기만 함</span>
+            </div>
+          </div>
+          
+        </article>
+
+        <!-- b-04 (447:3689) -->
+        <article class="bento-card bento-card--sm">
+          <div class="cap cap--bottom">
+            <h3 class="cap__title cap__title--20" style="font-size: 20px; font-weight: 600">보기만 하면 무료입니다</h3>
+            <p class="mw-300 cap__desc cap__desc--14" style="color: #64748B; font-size: 14px">알림을 받지 않고 보기만 하는 뷰어는 무료입니다.</p>
+          </div><div class="visual visual--soft visual--badge">
+            <span class="free-badge">뷰어 · 무료</span>
+            
+          </div>
+          
+        </article>
+
+        <!-- b-05 (447:3697) -->
+        <article class="bento-card bento-card--sm">
+          <div class="cap cap--bottom">
+            <h3 class="cap__title cap__title--20" style="font-size: 20px; font-weight: 600">초대로 들어옵니다</h3>
+            <p class="mw-300 cap__desc cap__desc--14" style="color: #64748B; font-size: 14px">마스터가 맴버를 추가로 초대할 수 있습니다.</p>
+          </div><div class="visual visual--brand visual--invite">
+            <div class="link-field">
+              <b>초대 링크</b>
+              <span class="link-field__fill" aria-hidden="true"></span>
+              <span class="link-field__copy">복사</span>
+            </div>
+            <div class="invite-meta">
+              <span class="pill">7일 뒤 만료</span>
+              <span class="pill">한 번만 사용</span>
+            </div>
+          </div>
+          
+        </article>
+      </div>
+
+      <!-- b-06 wide (447:3712) -->
+      <article class="bento-card bento-card--full">
+        <div class="cap">
+          <h3 class="cap__title cap__title--24" style="font-size: 20px; font-weight: 600">바뀐 것은 이력에 남습니다</h3>
+          <p class="mw-700 cap__desc" style="color: #64748b; font-size: 14px">역할을 바꾸거나 누군가 들어오고 나간 일은 조직 변경 이력에서 다시 볼 수 있습니다.</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <img src="images/dot-timeline.svg" alt="" width="8" height="8" aria-hidden="true">
+            <p class="tl-item__title">역할 변경</p>
+            <p class="tl-item__desc" style="color: #64748b">멤버 → 마스터</p>
+          </div>
+          <div class="tl-item">
+            <img src="images/dot-timeline.svg" alt="" width="8" height="8" aria-hidden="true">
+            <p class="tl-item__title">초대 수락</p>
+            <p class="tl-item__desc" style="color: #64748b">새 구성원 합류</p>
+          </div>
+          <div class="tl-item">
+            <img src="images/dot-timeline.svg" alt="" width="8" height="8" aria-hidden="true">
+            <p class="tl-item__title">조직 제외</p>
+            <p class="tl-item__desc" style="color: #64748b">구성원 나감</p>
+          </div>
+          <div class="tl-item">
+            <img src="images/dot-timeline.svg" alt="" width="8" height="8" aria-hidden="true">
+            <p class="tl-item__title">번호 배정 해제</p>
+            <p class="tl-item__desc" style="color: #64748b">연결 끊김</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. 짚어둘 것 — section-notes (512:2053)
+       ==================================================================== -->
+  <section class="notes">
+    <div class="section-head">
+      <span class="block-label">짚어둘 것</span>
+      <h2 class="section-head__title">미리 알아 두시면 좋습니다</h2>
+    </div>
+
+    <div class="note-grid">
+      <article class="note">
+        <span class="card-index" aria-hidden="true">01</span>
+        <div class="note__txt">
+          <h3 class="note__title">사업자번호 한개, 회사 하나</h3>
+          <p class="note__desc">같은 사업자 번호로 조직을 두 개 만들 수는 없습니다.</p>
+        </div>
+      </article><article class="note">
+        <span class="card-index" aria-hidden="true">02</span>
+        <div class="note__txt">
+          <h3 class="note__title">본인의&nbsp;<span style="letter-spacing: -0.55px">휴대폰 번호로 받습니다</span><br></h3>
+          <p class="note__desc">프로필에서 내 번호의 알림을 따로 관리합니다.</p>
+        </div>
+      </article>
+      
+      <article class="note">
+        <span class="card-index" aria-hidden="true">03</span>
+        <div class="note__txt">
+          <h3 class="note__title">합류할 때 고지합니다</h3>
+          <div class="note__desc"><div>마스터가 조직 전체 알림 이력을 확인함을</div><div>사전 고지 절차를 통해 사용자 동의를 수집합니다.&nbsp; &nbsp;</div></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. FAQ — section-faq (447:3775)
+       ==================================================================== -->
+  <section class="faq">
+    <div class="section-head">
+      <span class="block-label">자주 묻는 질문</span>
+      <h2 class="section-head__title">사용하기 전에 자주 하는 질문</h2>
+    </div>
+
+    <div class="acc">
+      <details class="acc__item" open="">
+        <summary class="acc__q">몇 명까지 쓸 수 있나요?</summary>
+        <p class="acc__a">등급마다 포함된 자리가 다르고 넘기면 요금이 더해집니다. 보기만 하는 뷰어는 자리를 쓰지 않습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">담당자가 퇴사하면 어떻게 되나요?</summary>
+        <p class="acc__a">조직에서 제외하면 그 번호로 가던 알림이 멈춥니다. 조건과 업무 기록은 회사에 남습니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">지사가 여러 곳인데 나눠서 쓰나요?</summary>
+        <p class="acc__a">한 조직 안에서 소재지를 여러 곳 등록합니다. 지사를 별도 조직으로 쪼개지 않습니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. Closing — section-closing (447:3899)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <p class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</p>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:4328) · 01~05와 동일
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div><!-- /page -->
+<script src="js/ds.js"></script>
+</body>
+</html>

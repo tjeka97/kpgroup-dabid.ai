@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon/DABID_logo_Favicon_300px.png">
+<link rel="apple-touch-icon" href="icon/DABID_logo_Favicon_300px.png">
+<title>제품개요 | 다입찰</title>
+<meta name="description" content="다입찰은 네 영역으로 되어 있습니다. 시작하기 · 알림 받기 · 조직 · PMS">
+<link rel="stylesheet" href="css/product.css">
+<link rel="stylesheet" href="css/shell.css">
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url("fonts/PretendardVariable.woff2") format("woff2")}
+.hero .hero__glow{opacity:.7}
+.closing .closing__box{background:radial-gradient(60% 45% at 18% 92%,rgba(59,130,246,.36),transparent 70%),radial-gradient(55% 40% at 85% 80%,rgba(96,165,250,.32),transparent 70%),linear-gradient(0deg,rgba(108,158,245,.8) 0%,rgba(143,181,248,.8) 32%,rgba(194,214,251,.8) 62%,rgba(248,250,252,.8) 100%)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ====================================================================
+       GNB — Intro/GNB (514:1718)
+       01.Main / 02.활용 사례와 동일 마크업. 현재 페이지(제품개요)만 aria-current 표시
+       ==================================================================== -->
+  <div class="beta-bar">
+    <span class="beta-bar__tag">OPEN BETA</span>
+    지금은 무료 오픈 베타 기간입니다. 누구나 무료로 체험하실 수 있습니다
+    <a class="beta-bar__link" href="pricing.html">혜택 보기</a>
+  </div>
+  <header class="gnb">
+    <div class="gnb__left">
+      <a class="gnb__logo" href="index.html"><img src="icon/DABID_logo_SVG_Primary.svg" alt="다입찰" width="116" height="33"></a>
+      <nav class="gnb__nav" aria-label="주 메뉴">
+        <div class="gnb__item">
+          <a href="product.html" aria-current="page">서비스 개요</a>
+          <div class="gnb__dropdown">
+            <a class="gnb__ddrow" href="product.html"><p class="gnb__ddtitle">서비스 소개</p><p class="gnb__dddesc">쉽고, 빠른 공공 입찰 알림 서비스</p></a>
+            <a class="gnb__ddrow" href="start.html"><p class="gnb__ddtitle">시작하기</p><p class="gnb__dddesc">사업자번호 하나로 조건을 만듭니다</p></a>
+            <a class="gnb__ddrow" href="alerts.html"><p class="gnb__ddtitle">알림 받기</p><p class="gnb__dddesc">참여할 수 있는 공고만 골라 보냅니다</p></a>
+            <a class="gnb__ddrow" href="org.html"><p class="gnb__ddtitle">조직</p><p class="gnb__dddesc">역할이 셋. 보기만 하는 사람은 무료입니다</p></a>
+            <a class="gnb__ddrow" href="#"><p class="gnb__ddtitle">PMS <span class="badge">준비중</span></p><p class="gnb__dddesc">알림 다음의 업무를 준비하고 있습니다</p></a>
+          </div>
+        </div>
+        <a href="cases.html">활용 사례</a>
+        <a href="pricing.html">요금 안내</a>
+        <a href="faq.html">이용가이드·FAQ</a>
+      </nav>
+    </div>
+    <div class="gnb__right">
+      <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+      <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+    </div>
+    <button class="gnb__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb-mobile">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+    </button>
+    <nav class="gnb__mobile" id="gnb-mobile" aria-label="모바일 메뉴" hidden="">
+      <a href="product.html">서비스 개요</a>
+      <a class="gnb__mobile-sub" href="product.html">서비스 소개</a>
+      <a class="gnb__mobile-sub" href="start.html">시작하기</a>
+      <a class="gnb__mobile-sub" href="alerts.html">알림 받기</a>
+      <a class="gnb__mobile-sub" href="org.html">조직</a>
+      <a class="gnb__mobile-sub" href="#">PMS <span class="badge">준비중</span></a>
+      <a href="cases.html">활용 사례</a>
+      <a href="pricing.html">요금 안내</a>
+      <a href="faq.html">이용가이드·FAQ</a>
+      <div class="gnb__mobile-btns">
+        <a class="gnb__btn gnb__btn--ghost" href="/login">로그인</a>
+        <a class="gnb__btn gnb__btn--primary" href="/signup">가입 시작</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ====================================================================
+       1. Hero — section-hero (514:1739)
+       배경 글로우 3개는 absolute. 02.활용 사례와 동일 좌표·동일 에셋
+       ==================================================================== -->
+  <section class="hero">
+    <img class="hero__glow hero__glow--1" src="images/glow-01-product.svg" alt="" aria-hidden="true" style="opacity: 1">
+    <img class="hero__glow hero__glow--2" src="images/glow-02-product.svg" alt="" aria-hidden="true" style="opacity: 1">
+    <img class="hero__glow hero__glow--3" src="images/glow-03-product.svg" alt="" aria-hidden="true">
+
+    <div class="hero__inner">
+      <!-- Title wrap (512:2490) -->
+      <div class="hero__title-wrap">
+        <span class="block-label block-label--outline" style="background-color: #FFFFFF">서비스 소개</span>
+        <h1 class="hero__headline"><p data-pm-slice="0 0 []">쉽고, 빠른 공공 입찰 알림 서비스</p></h1>
+        <p class="hero__subcopy">다입찰은 네 영역으로 되어 있습니다. 각 영역이 무엇을 바꾸는지 아래에서 확인하세요.</p>
+        <div class="hero__cta">
+          <a class="btn-primary" href="/signup">가입 시작 →</a>
+        </div>
+      </div>
+
+      <!-- mock-window (515:4924) — 알림 도착 화면 예시 -->
+      <div class="mock-window">
+        <div class="mock-window__topbar" aria-hidden="true">
+          <img src="images/dot-red.svg" alt="" width="10" height="10">
+          <img src="images/dot-yellow.svg" alt="" width="10" height="10">
+          <img src="images/dot-green.svg" alt="" width="10" height="10">
+        </div>
+        <div class="mock-window__body">
+          <div class="mock-head">
+            <img class="mock-head__avatar" src="images/avatar.svg" alt="" width="28" height="28" aria-hidden="true">
+            <span class="mock-head__name">다입찰</span>
+            <span class="mock-head__time">방금</span>
+          </div>
+          <div class="mock-bubble">
+            <p class="mock-bubble__title">○○시 차세대 행정정보시스템 구축</p>
+            <div class="chips">
+              <span class="chip chip--brand">지역 일치</span>
+              <span class="chip chip--green">면허 보유</span>
+              <span class="chip chip--white">참여 가능</span>
+            </div>
+          </div>
+          <p class="mock-window__caption">조건에 맞는 공고만 도착합니다</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. 네 영역 — section-products (514:8084)
+       벤토 2×2 (588×333). 카드마다 head + visual
+       ==================================================================== -->
+  <section class="products">
+    <div class="section-head">
+      <span class="block-label">네 영역</span>
+      <h2 class="section-head__title">다입찰은 네 영역으로 되어 있습니다.</h2>
+    </div>
+
+    <div class="change-grid">
+
+      <!-- 시작하기 (514:8090) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title" style="font-weight: 600">시작하기 - 사업자번호 하나로 조건을 만듭니다</h3>
+          <p class="bento__desc">지역과 면허, 관심 공고를 등록하면 그때부터 맞는 공고만 들어옵니다.</p>
+        </div>
+        <div class="visual visual--slate" style="background-color: #EEF2FF">
+          <div class="chips">
+            <span class="chip chip--brand">지역</span>
+            <span class="chip chip--purple">면허</span>
+            <span class="chip chip--slate">관심 공고</span>
+          </div>
+          <div class="row">
+            <p class="row__label">우리 회사 조건</p>
+            <span class="chip chip--green">등록됨</span>
+          </div>
+          <div class="row">
+            <p class="row__label">받을 공고 범위</p>
+            <span class="chip chip--green">설정</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 알림 받기 (514:8110) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title" style="font-weight: 600">알림 받기 - 맞는 공고만 알려드립니다</h3>
+          <p class="bento__desc">확실한 것은 바로, 애매한 것은 모아서 보냅니다. 받을 시간도 직접 정합니다.</p>
+        </div>
+        <div class="visual visual--indigo">
+          <div class="visual__head">
+            <p class="visual__head-label">도착한 공고</p>
+            <span class="chip chip--white">오늘</span>
+          </div>
+          <div class="row">
+            <p class="row__label">○○시 차세대 행정정보시스템 구축</p>
+            <span class="chip chip--purple">보냄</span>
+          </div>
+          <div class="row">
+            <p class="row__label">△△군 스마트 민원창구 운영 용역</p>
+            <span class="chip chip--purple">모음</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 조직 (514:8127) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title" style="font-weight: 600">회사 - 같이 보고 같이 챙깁니다</h3>
+          <p class="bento__desc">조직을 만들어 함께 쓰고, 담당자별로 받을 공고를 나눕니다.</p>
+        </div>
+        <div class="visual visual--slate" style="background-color: #EEF2FF">
+          <div class="visual__head">
+            <p class="visual__head-label">우리 조직</p><div class="visual__note"></div><span class="chip chip--white"><p data-pm-slice="0 0 []">구성원 초대 →</p></span>
+            
+          </div>
+          <div class="row">
+            <p class="row__label">영업</p>
+            <span class="chip chip--red">담당</span>
+          </div>
+          <div class="row">
+            <p class="row__label">기술</p>
+            <span class="chip chip--red">담당</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- PMS (514:8144) -->
+      <article class="bento">
+        <div class="bento__head">
+          <h3 class="bento__title" style="font-weight: 600">PMS - 알림받고 끝이 아닙니다</h3>
+          <p class="bento__desc">수주한 사업의 진행까지 이어서 볼 수 있도록 준비하고 있습니다.</p>
+        </div>
+        <div class="visual visual--indigo">
+          <div class="visual__head">
+            <p class="visual__head-label">진행 관리</p>
+            <span class="chip chip--white">준비중</span>
+          </div>
+          <!-- timebar (514:8153) — 디자인 자식 폭 합(550)이 부모(482)를 넘어 비율로 환산 -->
+          <div class="timebar" aria-hidden="true">
+            <span class="timebar__past"></span>
+            <span class="timebar__next"></span>
+          </div>
+          <div class="timebar-scale">
+            <span class="timebar-scale__left">수주 이후</span>
+            <span class="timebar-scale__right">이어서 관리</span>
+          </div>
+          <p class="visual__note">준비되는 대로 안내드립니다.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. FAQ — section-faq (515:2509)
+       디자인에 접힘 표시가 없어 정적 노출 (사용자 확정)
+       ==================================================================== -->
+  <section class="faq">
+    <div class="section-head">
+      <span class="block-label">자주 묻는 질문</span>
+      <h2 class="section-head__title">사용하기 전에 자주 하는 질문</h2>
+    </div>
+
+    <div class="acc">
+      <details class="acc__item" open="">
+        <summary class="acc__q">어디부터 보면 되나요?</summary>
+        <p class="acc__a">시작하기입니다. 조건을 만드는 것이 출발점이고, 나머지는 그 조건 위에서 움직입니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">지금 다 쓸 수 있나요?</summary>
+        <p class="acc__a">시작하기 · 알림 받기 · 조직은 쓸 수 있습니다. PMS는 준비 중입니다.</p>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__q">혼자 써도 되나요?</summary>
+        <p class="acc__a">조직이 자동으로 만들어지고 혼자여도 그대로 씁니다. 사람이 늘면 초대하면 됩니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. Closing — section-closing (515:2534)
+       ==================================================================== -->
+  <section class="closing">
+    <div class="closing__box">
+      <p class="closing__headline">사업자번호만 준비하시면<br class="br-pc">나머지는 알아서 채워집니다</p>
+      <p class="closing__sub">입찰 정보, 찾는 방식부터 달라집니다.</p>
+      <a class="closing__cta" href="/signup">가입 시작 →</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ====================================================================
+       Footer — Intro/Footer (515:4329) · 01.Main / 02.활용 사례와 동일
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer__columns">
+      <nav class="footer__col" aria-label="서비스 개요"><p class="footer__heading">서비스 개요</p><a href="product.html">서비스 소개</a><a href="start.html">시작하기</a><a href="alerts.html">알림 받기</a><a href="org.html">조직</a><a href="#">PMS</a><a href="cases.html">활용 사례</a></nav>
+      <nav class="footer__col" aria-label="지원"><p class="footer__heading">지원</p><a href="faq.html">이용가이드·FAQ</a><a href="/support">문의하기</a><a href="/newsletter">뉴스레터 아카이브</a><a href="notice.html">공지사항</a><a href="pricing.html">요금 안내</a><a href="blog.html">블로그</a></nav>
+      <nav class="footer__col" aria-label="약관"><p class="footer__heading">약관</p><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></nav>
+      <nav class="footer__col" aria-label="계정"><p class="footer__heading">계정</p><a href="/login">로그인</a><a href="/signup">회원가입</a></nav>
+    </div>
+    <div class="footer__bizbar">
+      <span class="biz">상호<span class="biz__value">(주)하라</span></span>
+      <span class="biz">대표이사<span class="biz__value">김길수</span></span>
+      <span class="biz">주소<span class="biz__value">서울특별시 영등포구 당산로41길 11, 414호(당산동4가, 당산 SK V1 center)</span></span>
+      <span class="biz">사업자등록번호<span class="biz__value">331-81-02731</span></span>
+    </div>
+    <div class="minor">
+      <span>© 2026 (주)하라. All rights reserved.</span>
+      <span class="minor__contact">
+        <a href="mailto:help@dabid.ai"><span class="minor__key">문의</span>help@dabid.ai</a>
+        <span><span class="minor__key">대표전화</span>02-0000-0000</span>
+      </span>
+    </div>
+  </footer>
+
+</div><!-- /page -->
+<script src="js/ds.js"></script>
+</body>
+</html>

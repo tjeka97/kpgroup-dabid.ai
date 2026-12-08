@@ -1,0 +1,4 @@
+*.bak-beta
+.claude/
+.DS_Store
+Thumbs.db
